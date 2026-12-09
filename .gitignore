@@ -1,0 +1,12 @@
+node_modules
+out
+ref
+analysis
+*.mp4
+*.mp4.tmp
+public/audio/*
+!public/audio/.gitkeep
+!docs/preview/*.mp4
+.DS_Store
+.env
+*.pat

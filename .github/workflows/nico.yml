@@ -1,0 +1,142 @@
+name: Nico — Toon25D production
+# gates -> QA stills (+ palette gate, contact sheets) -> [full] chunked parallel render (video only) + deterministic audio mix -> mux -> MP4 QA
+# Narration is NEVER stored in git: it is downloaded from the owner's Drive file id held in the secret NARRATION_DRIVE_ID and verified by sha256.
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'qa = gates + stills   |   full = qa + full render + mux + MP4 QA', default: 'qa'}
+      every: {description: 'QA stills: one frame per N beats (1 = every beat)', default: '5'}
+      scale: {description: 'render scale (1 = 1920x1080, 0.6667 = 1280x720)', default: '1'}
+      chunks: {description: 'parallel render chunks', default: '40'}
+      crf: {description: 'x264 CRF', default: '17'}
+  push:
+    branches: [main]
+    paths: ['src/**', 'storyboard/**', 'scripts/**', 'episodes/nico.json', 'timing/**', '.github/workflows/nico.yml']
+concurrency: {group: nico-${{ github.ref }}-${{ github.event.inputs.mode || 'push' }}, cancel-in-progress: false}
+env:
+  APT_LIBS: libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 ffmpeg imagemagick fonts-dejavu-core
+  NARRATION_DRIVE_ID: ${{ secrets.NARRATION_DRIVE_ID }}
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20, cache: npm}
+      - run: npm ci
+      - name: TypeScript
+        run: npx tsc --noEmit
+      - name: Storyboard is reproducible from the measured timing
+        run: |
+          node scripts/build-nico-storyboard.mjs
+          git diff --exit-code episodes/nico.json
+      - name: Storyboard gates (timing, lip-sync law, continuity, grammar)
+        run: node scripts/nico-qa.mjs
+      - name: Kit gates (existing demos still lint)
+        run: node scripts/storyboard-lint.mjs episodes/it-v15.json
+
+  stills:
+    needs: gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20, cache: npm}
+      - run: sudo apt-get update && sudo apt-get install -y $APT_LIBS
+      - run: npm ci
+      - run: bash scripts/fetch-narration.sh
+      - name: QA stills (actual frames of the actual composition)
+        run: |
+          FRAMES=$(node scripts/nico-frames.mjs --every=${{ github.event.inputs.every || '5' }})
+          echo "frames: $FRAMES"
+          /usr/bin/time -v node scripts/stills.mjs $FRAMES --comp=Nico --scale=0.5 2> time.log || { tail -40 time.log; exit 1; }
+          grep -E "Elapsed|Maximum resident" time.log
+      - name: Palette gate (italiano band, can fail)
+        run: node scripts/palette.mjs out/stills/Nico*.png --channel=italiano | tee out/palette.txt
+        continue-on-error: true
+      - name: Contact sheets
+        run: |
+          cd out/stills
+          ls Nico_f*.png | sort > ../list.txt
+          split -l 30 -d ../list.txt ../part_
+          for p in ../part_*; do montage $(cat $p) -tile 5x6 -geometry 384x216+3+3 -background '#101018' ../sheet_$(basename $p).jpg; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: nico-stills, path: out, retention-days: 14}
+
+  plan:
+    if: github.event.inputs.mode == 'full'
+    needs: gates
+    runs-on: ubuntu-latest
+    outputs: {matrix: '${{ steps.m.outputs.matrix }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(node scripts/nico-chunks.mjs ${{ github.event.inputs.chunks || '40' }})" >> "$GITHUB_OUTPUT"
+
+  render:
+    if: github.event.inputs.mode == 'full'
+    needs: [plan, stills]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20, cache: npm}
+      - run: sudo apt-get update && sudo apt-get install -y $APT_LIBS
+      - run: npm ci
+      - run: bash scripts/fetch-narration.sh
+      - name: Render frames ${{ matrix.s }}-${{ matrix.e }} (video only; audio is mixed deterministically below)
+        run: |
+          mkdir -p out
+          npx remotion render Nico out/chunk_${{ matrix.c }}.mp4 --frames=${{ matrix.s }}-${{ matrix.e }} --scale=${{ github.event.inputs.scale || '1' }} --muted --gl=swangle --concurrency=4 --codec=h264 --crf=${{ github.event.inputs.crf || '17' }} --pixel-format=yuv420p
+      - uses: actions/upload-artifact@v4
+        with: {name: 'chunk-${{ matrix.c }}', path: 'out/chunk_${{ matrix.c }}.mp4', retention-days: 7}
+
+  mix:
+    if: github.event.inputs.mode == 'full'
+    needs: gates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: bash scripts/fetch-narration.sh
+      - run: node scripts/nico-mix.mjs
+      - uses: actions/upload-artifact@v4
+        with: {name: nico-mix, path: out/nico_mix.wav, retention-days: 7}
+
+  final:
+    if: github.event.inputs.mode == 'full'
+    needs: [render, mix]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg imagemagick
+      - uses: actions/download-artifact@v4
+        with: {path: dl}
+      - name: Concatenate chunks (contiguity + frame-count verified) and mux the narration mix
+        run: |
+          mkdir -p out && : > list.txt
+          for f in $(ls dl/chunk-*/chunk_*.mp4 | sort -t_ -k2 -n); do echo "file '$PWD/$f'" >> list.txt; done
+          EXPECT=$(node scripts/nico-chunks.mjs --total)
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy out/video_silent.mp4
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 out/video_silent.mp4)
+          echo "frames expected=$EXPECT got=$GOT"; [ "$EXPECT" = "$GOT" ] || { echo "FRAME COUNT MISMATCH"; exit 1; }
+          ffmpeg -y -i out/video_silent.mp4 -i dl/nico-mix/nico_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 -movflags +faststart out/Nico_E_se_diventassi_il_ragazzo_piu_attraente.mp4
+      - name: MP4 QA (streams, black frames, loudness, sync points, contact sheet)
+        run: |
+          F=out/Nico_E_se_diventassi_il_ragazzo_piu_attraente.mp4
+          ffprobe -v error -show_entries format=duration,size,bit_rate:stream=codec_name,width,height,r_frame_rate,nb_frames,channels,sample_rate -of json $F | tee out/ffprobe.json
+          ffmpeg -hide_banner -i $F -vf "blackdetect=d=0.2:pix_th=0.04" -an -f null - 2>&1 | grep -E "black_start" | tee out/blackdetect.txt || true
+          ffmpeg -hide_banner -i $F -af "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json,volumedetect" -vn -f null - 2> out/loudness.txt || true
+          grep -E "input_i|input_tp|max_volume|mean_volume" out/loudness.txt || true
+          node scripts/nico-frames.mjs --every=3 --sheet > out/sheet_frames.txt
+          i=0; for t in $(cat out/sheet_frames.txt); do ffmpeg -loglevel error -y -ss $t -i $F -frames:v 1 -vf scale=384:216 out/s_$(printf %04d $i).jpg; i=$((i+1)); done
+          cd out && ls s_*.jpg | sort > l.txt && split -l 30 -d l.txt p_ && for p in p_*; do montage $(cat $p) -tile 5x6 -geometry +3+3 -background '#101018' final_sheet_$p.jpg; done; rm -f s_*.jpg p_* l.txt
+      - uses: actions/upload-artifact@v4
+        with: {name: nico-final, path: out, retention-days: 30}

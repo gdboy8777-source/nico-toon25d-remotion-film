@@ -1,0 +1,2473 @@
+{
+"duration": 687.63,
+"speechStart": 0.0,
+"speechEnd": 687.57,
+"lines": [
+{
+"i": 0,
+"text": "Venerdì, sono le undici e cinquantatré di sera.",
+"start": 0.0,
+"end": 4.33,
+"s0": 0.0,
+"s1": 3.72,
+"dialogue": false
+},
+{
+"i": 1,
+"text": "Ti restano sette minuti.",
+"start": 4.33,
+"end": 6.685,
+"s0": 4.94,
+"s1": 6.2,
+"dialogue": false
+},
+{
+"i": 2,
+"text": "Sette minuti prima che il tuo viso torni esattamente com'era una settimana fa.",
+"start": 6.685,
+"end": 12.545,
+"s0": 7.17,
+"s1": 11.79,
+"dialogue": false
+},
+{
+"i": 3,
+"text": "Sul telefono hai appena ricevuto un video.",
+"start": 12.545,
+"end": 15.865,
+"s0": 13.3,
+"s1": 15.4,
+"dialogue": false
+},
+{
+"i": 4,
+"text": "È Sofia.",
+"start": 15.865,
+"end": 17.4,
+"s0": 16.33,
+"s1": 16.95,
+"dialogue": false
+},
+{
+"i": 5,
+"text": "La ragazza più popolare del liceo.",
+"start": 17.4,
+"end": 19.875,
+"s0": 17.85,
+"s1": 19.41,
+"dialogue": false
+},
+{
+"i": 6,
+"text": "Nel video sta ridendo con le sue amiche.",
+"start": 19.875,
+"end": 23.335,
+"s0": 20.34,
+"s1": 22.78,
+"dialogue": false
+},
+{
+"i": 7,
+"text": "«No, ragazze, ma secondo voi mi piace davvero Nico? Era solo per far ingelosire Lorenzo.»",
+"start": 23.335,
+"end": 29.905,
+"s0": 23.89,
+"s1": 29.35,
+"dialogue": true
+},
+{
+"i": 8,
+"text": "Qualcuno ride.",
+"start": 29.905,
+"end": 31.625,
+"s0": 30.46,
+"s1": 31.27,
+"dialogue": false
+},
+{
+"i": 9,
+"text": "Il video è già stato condiviso decine di volte.",
+"start": 31.625,
+"end": 35.44,
+"s0": 31.98,
+"s1": 34.96,
+"dialogue": false
+},
+{
+"i": 10,
+"text": "E la cosa peggiore è che, per qualche giorno, ci avevi creduto anche tu.",
+"start": 35.44,
+"end": 40.075,
+"s0": 35.92,
+"s1": 39.7,
+"dialogue": false
+},
+{
+"i": 11,
+"text": "Ma per capire come sei arrivato a questo punto, bisogna tornare a sette giorni prima.",
+"start": 40.075,
+"end": 44.96,
+"s0": 40.45,
+"s1": 44.42,
+"dialogue": false
+},
+{
+"i": 12,
+"text": "Quando eri ancora praticamente invisibile.",
+"start": 44.96,
+"end": 47.79,
+"s0": 45.5,
+"s1": 47.21,
+"dialogue": false
+},
+{
+"i": 13,
+"text": "Hai diciassette anni.",
+"start": 47.79,
+"end": 49.855,
+"s0": 48.37,
+"s1": 49.54,
+"dialogue": false
+},
+{
+"i": 14,
+"text": "Ti chiami Nico e frequenti la quarta superiore.",
+"start": 49.855,
+"end": 52.93,
+"s0": 50.17,
+"s1": 52.55,
+"dialogue": false
+},
+{
+"i": 15,
+"text": "Non sei uno sfigato. Non sei nemmeno particolarmente antipatico.",
+"start": 52.93,
+"end": 57.545,
+"s0": 53.31,
+"s1": 57.27,
+"dialogue": false
+},
+{
+"i": 16,
+"text": "Semplicemente, non sei uno di quelli che attirano l'attenzione.",
+"start": 57.545,
+"end": 61.805,
+"s0": 57.82,
+"s1": 61.37,
+"dialogue": false
+},
+{
+"i": 17,
+"text": "A scuola hai qualche amico, ma quando arriva il fine settimana nessuno pensa davvero di invitarti.",
+"start": 61.805,
+"end": 67.29,
+"s0": 62.24,
+"s1": 66.95,
+"dialogue": false
+},
+{
+"i": 18,
+"text": "Le ragazze ti parlano quando devono chiederti gli appunti.",
+"start": 67.29,
+"end": 71.0,
+"s0": 67.63,
+"s1": 70.6,
+"dialogue": false
+},
+{
+"i": 19,
+"text": "I ragazzi ti cercano quando hanno bisogno di una mano con qualcosa.",
+"start": 71.0,
+"end": 74.44,
+"s0": 71.4,
+"s1": 74.1,
+"dialogue": false
+},
+{
+"i": 20,
+"text": "E poi c'è Sofia.",
+"start": 74.44,
+"end": 76.71,
+"s0": 74.78,
+"s1": 76.15,
+"dialogue": false
+},
+{
+"i": 21,
+"text": "La conosci da quasi due anni.",
+"start": 76.71,
+"end": 79.185,
+"s0": 77.27,
+"s1": 78.73,
+"dialogue": false
+},
+{
+"i": 22,
+"text": "Ha migliaia di follower, esce sempre con le persone giuste e sembra conoscere tutti.",
+"start": 79.185,
+"end": 84.445,
+"s0": 79.64,
+"s1": 84.08,
+"dialogue": false
+},
+{
+"i": 23,
+"text": "Una volta hai provato a scriverle.",
+"start": 84.445,
+"end": 87.095,
+"s0": 84.81,
+"s1": 86.65,
+"dialogue": false
+},
+{
+"i": 24,
+"text": "Ha visualizzato il messaggio.",
+"start": 87.095,
+"end": 89.335,
+"s0": 87.54,
+"s1": 88.82,
+"dialogue": false
+},
+{
+"i": 25,
+"text": "Non ha mai risposto.",
+"start": 89.335,
+"end": 91.02,
+"s0": 89.85,
+"s1": 90.63,
+"dialogue": false
+},
+{
+"i": 26,
+"text": "Venerdì sera sei a casa, sdraiato sul letto, mentre scorri Instagram.",
+"start": 91.02,
+"end": 96.63,
+"s0": 91.41,
+"s1": 96.16,
+"dialogue": false
+},
+{
+"i": 27,
+"text": "Ti compare una pubblicità piuttosto strana.",
+"start": 96.63,
+"end": 99.695,
+"s0": 97.1,
+"s1": 99.36,
+"dialogue": false
+},
+{
+"i": 28,
+"text": "«Vuoi diventare la persona più attraente della tua scuola?»",
+"start": 99.695,
+"end": 103.71,
+"s0": 100.03,
+"s1": 103.15,
+"dialogue": true
+},
+{
+"i": 29,
+"text": "Sotto c'è un pulsante.",
+"start": 103.71,
+"end": 105.885,
+"s0": 104.27,
+"s1": 105.57,
+"dialogue": false
+},
+{
+"i": 30,
+"text": "Prova gratuita. Sette giorni.",
+"start": 105.885,
+"end": 108.51,
+"s0": 106.2,
+"s1": 108.11,
+"dialogue": false
+},
+{
+"i": 31,
+"text": "Ridi.",
+"start": 108.51,
+"end": 110.52,
+"s0": 108.91,
+"s1": 110.05,
+"dialogue": false
+},
+{
+"i": 32,
+"text": "Pensi sia uno di quei filtri stupidi.",
+"start": 110.52,
+"end": 113.14,
+"s0": 110.99,
+"s1": 112.67,
+"dialogue": false
+},
+{
+"i": 33,
+"text": "Ma poi leggi un'altra frase.",
+"start": 113.14,
+"end": 115.45,
+"s0": 113.61,
+"s1": 114.86,
+"dialogue": false
+},
+{
+"i": 34,
+"text": "«Scopri cosa succede quando nessuno riesce più a ignorarti.»",
+"start": 115.45,
+"end": 120.035,
+"s0": 116.04,
+"s1": 119.63,
+"dialogue": true
+},
+{
+"i": 35,
+"text": "Carichi una tua foto.",
+"start": 120.035,
+"end": 122.64,
+"s0": 120.44,
+"s1": 122.18,
+"dialogue": false
+},
+{
+"i": 36,
+"text": "L'app analizza il tuo viso.",
+"start": 122.64,
+"end": 125.28,
+"s0": 123.1,
+"s1": 124.74,
+"dialogue": false
+},
+{
+"i": 37,
+"text": "Poi compare una domanda.",
+"start": 125.28,
+"end": 127.265,
+"s0": 125.82,
+"s1": 126.84,
+"dialogue": false
+},
+{
+"i": 38,
+"text": "«Vuoi attivare la trasformazione?»",
+"start": 127.265,
+"end": 130.205,
+"s0": 127.69,
+"s1": 129.73,
+"dialogue": true
+},
+{
+"i": 39,
+"text": "Senza pensarci troppo, premi sì.",
+"start": 130.205,
+"end": 133.195,
+"s0": 130.68,
+"s1": 132.68,
+"dialogue": false
+},
+{
+"i": 40,
+"text": "Lo schermo diventa nero.",
+"start": 133.195,
+"end": 135.615,
+"s0": 133.71,
+"s1": 135.12,
+"dialogue": false
+},
+{
+"i": 41,
+"text": "E non succede assolutamente niente.",
+"start": 135.615,
+"end": 138.365,
+"s0": 136.11,
+"s1": 138.04,
+"dialogue": false
+},
+{
+"i": 42,
+"text": "Almeno, per qualche ora.",
+"start": 138.365,
+"end": 140.24,
+"s0": 138.69,
+"s1": 139.88,
+"dialogue": false
+},
+{
+"i": 43,
+"text": "La mattina successiva ti svegli e vai in bagno.",
+"start": 140.24,
+"end": 144.29,
+"s0": 140.6,
+"s1": 143.95,
+"dialogue": false
+},
+{
+"i": 44,
+"text": "Ti guardi allo specchio.",
+"start": 144.29,
+"end": 146.64,
+"s0": 144.63,
+"s1": 146.21,
+"dialogue": false
+},
+{
+"i": 45,
+"text": "Ti blocchi.",
+"start": 146.64,
+"end": 148.085,
+"s0": 147.07,
+"s1": 147.64,
+"dialogue": false
+},
+{
+"i": 46,
+"text": "Il tuo viso è completamente diverso.",
+"start": 148.085,
+"end": 151.15,
+"s0": 148.53,
+"s1": 150.66,
+"dialogue": false
+},
+{
+"i": 47,
+"text": "I capelli sembrano appena usciti da un salone.",
+"start": 151.15,
+"end": 154.525,
+"s0": 151.64,
+"s1": 154.08,
+"dialogue": false
+},
+{
+"i": 48,
+"text": "La pelle è perfetta.",
+"start": 154.525,
+"end": 156.42,
+"s0": 154.97,
+"s1": 155.97,
+"dialogue": false
+},
+{
+"i": 49,
+"text": "I tuoi lineamenti sono cambiati, ma sei ancora riconoscibile.",
+"start": 156.42,
+"end": 160.845,
+"s0": 156.87,
+"s1": 160.39,
+"dialogue": false
+},
+{
+"i": 50,
+"text": "Sembri una versione di te stesso che non è mai esistita.",
+"start": 160.845,
+"end": 164.36,
+"s0": 161.3,
+"s1": 163.95,
+"dialogue": false
+},
+{
+"i": 51,
+"text": "Prendi il telefono.",
+"start": 164.36,
+"end": 166.035,
+"s0": 164.77,
+"s1": 165.59,
+"dialogue": false
+},
+{
+"i": 52,
+"text": "L'app è ancora aperta.",
+"start": 166.035,
+"end": 167.925,
+"s0": 166.48,
+"s1": 167.51,
+"dialogue": false
+},
+{
+"i": 53,
+"text": "Sei giorni e ventitré ore rimanenti.",
+"start": 167.925,
+"end": 170.715,
+"s0": 168.34,
+"s1": 170.25,
+"dialogue": false
+},
+{
+"i": 54,
+"text": "Pensi sia impossibile.",
+"start": 170.715,
+"end": 172.595,
+"s0": 171.18,
+"s1": 172.18,
+"dialogue": false
+},
+{
+"i": 55,
+"text": "Ma hai altro a cui pensare.",
+"start": 172.595,
+"end": 174.62,
+"s0": 173.01,
+"s1": 174.12,
+"dialogue": false
+},
+{
+"i": 56,
+"text": "Arrivi a scuola.",
+"start": 174.62,
+"end": 176.175,
+"s0": 175.12,
+"s1": 175.77,
+"dialogue": false
+},
+{
+"i": 57,
+"text": "Mentre attraversi il corridoio, due ragazze smettono di parlare.",
+"start": 176.175,
+"end": 180.245,
+"s0": 176.58,
+"s1": 179.91,
+"dialogue": false
+},
+{
+"i": 58,
+"text": "Una sussurra:",
+"start": 180.245,
+"end": 181.755,
+"s0": 180.58,
+"s1": 181.39,
+"dialogue": false
+},
+{
+"i": 59,
+"text": "«Ma quello è Nico?»",
+"start": 181.755,
+"end": 183.23,
+"s0": 182.12,
+"s1": 182.8,
+"dialogue": true
+},
+{
+"i": 60,
+"text": "L'altra si gira.",
+"start": 183.23,
+"end": 184.7,
+"s0": 183.66,
+"s1": 184.32,
+"dialogue": false
+},
+{
+"i": 61,
+"text": "«Aspetta, davvero?»",
+"start": 184.7,
+"end": 186.57,
+"s0": 185.08,
+"s1": 186.19,
+"dialogue": true
+},
+{
+"i": 62,
+"text": "Entri in classe.",
+"start": 186.57,
+"end": 187.88,
+"s0": 186.95,
+"s1": 187.59,
+"dialogue": false
+},
+{
+"i": 63,
+"text": "Il tuo amico Leo ti guarda.",
+"start": 187.88,
+"end": 189.755,
+"s0": 188.17,
+"s1": 189.31,
+"dialogue": false
+},
+{
+"i": 64,
+"text": "«Fra, che hai combinato?»",
+"start": 189.755,
+"end": 191.445,
+"s0": 190.2,
+"s1": 191.06,
+"dialogue": true
+},
+{
+"i": 65,
+"text": "«In che senso?»",
+"start": 191.445,
+"end": 192.8,
+"s0": 191.83,
+"s1": 192.43,
+"dialogue": true
+},
+{
+"i": 66,
+"text": "«Ma ti sei visto allo specchio stamattina?»",
+"start": 192.8,
+"end": 195.155,
+"s0": 193.17,
+"s1": 194.75,
+"dialogue": true
+},
+{
+"i": 67,
+"text": "Poi Sofia si avvicina al tuo banco.",
+"start": 195.155,
+"end": 197.625,
+"s0": 195.56,
+"s1": 197.27,
+"dialogue": false
+},
+{
+"i": 68,
+"text": "«Ehi, Nico.»",
+"start": 197.625,
+"end": 198.81,
+"s0": 197.98,
+"s1": 198.41,
+"dialogue": true
+},
+{
+"i": 69,
+"text": "La guardi.",
+"start": 198.81,
+"end": 200.085,
+"s0": 199.21,
+"s1": 199.68,
+"dialogue": false
+},
+{
+"i": 70,
+"text": "«Ciao.»",
+"start": 200.085,
+"end": 201.075,
+"s0": 200.49,
+"s1": 200.7,
+"dialogue": true
+},
+{
+"i": 71,
+"text": "Lei sorride.",
+"start": 201.075,
+"end": 202.395,
+"s0": 201.45,
+"s1": 202.06,
+"dialogue": false
+},
+{
+"i": 72,
+"text": "«Hai cambiato qualcosa? Stai benissimo.»",
+"start": 202.395,
+"end": 205.23,
+"s0": 202.73,
+"s1": 204.84,
+"dialogue": true
+},
+{
+"i": 73,
+"text": "Per la prima volta da quando la conosci, è lei a iniziare una conversazione.",
+"start": 205.23,
+"end": 209.91,
+"s0": 205.62,
+"s1": 209.52,
+"dialogue": false
+},
+{
+"i": 74,
+"text": "E tu non vuoi che finisca.",
+"start": 209.91,
+"end": 211.83,
+"s0": 210.3,
+"s1": 211.4,
+"dialogue": false
+},
+{
+"i": 75,
+"text": "Nei giorni successivi succede qualcosa di assurdo.",
+"start": 211.83,
+"end": 214.945,
+"s0": 212.26,
+"s1": 214.52,
+"dialogue": false
+},
+{
+"i": 76,
+"text": "Ricevi richieste di amicizia da ragazze che non hai mai visto.",
+"start": 214.945,
+"end": 218.695,
+"s0": 215.37,
+"s1": 218.23,
+"dialogue": false
+},
+{
+"i": 77,
+"text": "Una ti scrive:",
+"start": 218.695,
+"end": 220.175,
+"s0": 219.16,
+"s1": 219.83,
+"dialogue": false
+},
+{
+"i": 78,
+"text": "«Ma sei single?»",
+"start": 220.175,
+"end": 221.525,
+"s0": 220.52,
+"s1": 221.16,
+"dialogue": true
+},
+{
+"i": 79,
+"text": "Un'altra ti manda una foto e ti chiede se vi siete già incontrati.",
+"start": 221.525,
+"end": 225.0,
+"s0": 221.89,
+"s1": 224.55,
+"dialogue": false
+},
+{
+"i": 80,
+"text": "Durante l'intervallo, una ragazza di un'altra classe si avvicina.",
+"start": 225.0,
+"end": 229.095,
+"s0": 225.45,
+"s1": 228.76,
+"dialogue": false
+},
+{
+"i": 81,
+"text": "«Nico, vero? Ti seguo su Instagram.»",
+"start": 229.095,
+"end": 231.91,
+"s0": 229.43,
+"s1": 231.54,
+"dialogue": true
+},
+{
+"i": 82,
+"text": "Non hai idea di chi sia.",
+"start": 231.91,
+"end": 233.72,
+"s0": 232.28,
+"s1": 233.34,
+"dialogue": false
+},
+{
+"i": 83,
+"text": "Eppure lei conosce già il tuo nome.",
+"start": 233.72,
+"end": 236.065,
+"s0": 234.1,
+"s1": 235.61,
+"dialogue": false
+},
+{
+"i": 84,
+"text": "Nel frattempo, il tuo profilo passa da poche centinaia a migliaia di follower.",
+"start": 236.065,
+"end": 240.88,
+"s0": 236.52,
+"s1": 240.39,
+"dialogue": false
+},
+{
+"i": 85,
+"text": "Sofia comincia a mettere like alle tue storie.",
+"start": 240.88,
+"end": 243.64,
+"s0": 241.37,
+"s1": 243.24,
+"dialogue": false
+},
+{
+"i": 86,
+"text": "Poi ti scrive.",
+"start": 243.64,
+"end": 244.95,
+"s0": 244.04,
+"s1": 244.58,
+"dialogue": false
+},
+{
+"i": 87,
+"text": "«Che fai sabato sera?»",
+"start": 244.95,
+"end": 246.525,
+"s0": 245.32,
+"s1": 246.12,
+"dialogue": true
+},
+{
+"i": 88,
+"text": "«Non lo so ancora. Perché?»",
+"start": 246.525,
+"end": 248.165,
+"s0": 246.93,
+"s1": 247.75,
+"dialogue": true
+},
+{
+"i": 89,
+"text": "«Vieni alla festa di Matteo. Ci sarò anch'io.»",
+"start": 248.165,
+"end": 251.245,
+"s0": 248.58,
+"s1": 250.94,
+"dialogue": true
+},
+{
+"i": 90,
+"text": "Rileggi il messaggio.",
+"start": 251.245,
+"end": 252.935,
+"s0": 251.55,
+"s1": 252.57,
+"dialogue": false
+},
+{
+"i": 91,
+"text": "Due volte.",
+"start": 252.935,
+"end": 254.13,
+"s0": 253.3,
+"s1": 253.81,
+"dialogue": false
+},
+{
+"i": 92,
+"text": "Poi tre.",
+"start": 254.13,
+"end": 255.14,
+"s0": 254.45,
+"s1": 254.74,
+"dialogue": false
+},
+{
+"i": 93,
+"text": "Leo, seduto accanto a te, nota il sorriso.",
+"start": 255.14,
+"end": 258.02,
+"s0": 255.54,
+"s1": 257.64,
+"dialogue": false
+},
+{
+"i": 94,
+"text": "«È Sofia?»",
+"start": 258.02,
+"end": 259.295,
+"s0": 258.4,
+"s1": 258.88,
+"dialogue": true
+},
+{
+"i": 95,
+"text": "«Forse.»",
+"start": 259.295,
+"end": 260.47,
+"s0": 259.71,
+"s1": 260.06,
+"dialogue": true
+},
+{
+"i": 96,
+"text": "«Ah. Capito.»",
+"start": 260.47,
+"end": 262.125,
+"s0": 260.88,
+"s1": 261.75,
+"dialogue": true
+},
+{
+"i": 97,
+"text": "«Che c'è?»",
+"start": 262.125,
+"end": 263.195,
+"s0": 262.5,
+"s1": 262.81,
+"dialogue": true
+},
+{
+"i": 98,
+"text": "«Niente. Solo che fino alla settimana scorsa non ti rispondeva nemmeno.»",
+"start": 263.195,
+"end": 267.55,
+"s0": 263.58,
+"s1": 267.15,
+"dialogue": true
+},
+{
+"i": 99,
+"text": "Non gli dai importanza.",
+"start": 267.55,
+"end": 269.31,
+"s0": 267.95,
+"s1": 268.94,
+"dialogue": false
+},
+{
+"i": 100,
+"text": "Adesso hai finalmente l'attenzione che volevi.",
+"start": 269.31,
+"end": 272.015,
+"s0": 269.68,
+"s1": 271.66,
+"dialogue": false
+},
+{
+"i": 101,
+"text": "E non hai nessuna intenzione di rinunciarci.",
+"start": 272.015,
+"end": 274.745,
+"s0": 272.37,
+"s1": 274.34,
+"dialogue": false
+},
+{
+"i": 102,
+"text": "Sabato sera arrivi alla festa.",
+"start": 274.745,
+"end": 276.86,
+"s0": 275.15,
+"s1": 276.65,
+"dialogue": false
+},
+{
+"i": 103,
+"text": "Ci sono praticamente tutti quelli del liceo.",
+"start": 276.86,
+"end": 279.57,
+"s0": 277.07,
+"s1": 279.03,
+"dialogue": false
+},
+{
+"i": 104,
+"text": "Sofia ti vede e viene subito verso di te.",
+"start": 279.57,
+"end": 282.795,
+"s0": 280.11,
+"s1": 282.2,
+"dialogue": false
+},
+{
+"i": 105,
+"text": "«Pensavo non venissi.»",
+"start": 282.795,
+"end": 284.775,
+"s0": 283.39,
+"s1": 284.19,
+"dialogue": true
+},
+{
+"i": 106,
+"text": "«Avevo detto che sarei venuto.»",
+"start": 284.775,
+"end": 287.135,
+"s0": 285.36,
+"s1": 286.53,
+"dialogue": true
+},
+{
+"i": 107,
+"text": "Parlate, ridete e fate qualche foto.",
+"start": 287.135,
+"end": 290.74,
+"s0": 287.74,
+"s1": 290.1,
+"dialogue": false
+},
+{
+"i": 108,
+"text": "A un certo punto ti prende sottobraccio.",
+"start": 290.74,
+"end": 293.645,
+"s0": 291.38,
+"s1": 292.94,
+"dialogue": false
+},
+{
+"i": 109,
+"text": "«Ti devo chiedere una cosa.»",
+"start": 293.645,
+"end": 296.07,
+"s0": 294.35,
+"s1": 295.29,
+"dialogue": true
+},
+{
+"i": 110,
+"text": "«Dimmi.»",
+"start": 296.07,
+"end": 297.625,
+"s0": 296.85,
+"s1": 297.12,
+"dialogue": true
+},
+{
+"i": 111,
+"text": "«Hai presente Lorenzo?»",
+"start": 297.625,
+"end": 299.74,
+"s0": 298.13,
+"s1": 299.16,
+"dialogue": true
+},
+{
+"i": 112,
+"text": "Certo che lo conosci.",
+"start": 299.74,
+"end": 301.42,
+"s0": 300.32,
+"s1": 301.17,
+"dialogue": false
+},
+{
+"i": 113,
+"text": "Era il ragazzo più popolare della scuola prima che tutti iniziassero a parlare di te.",
+"start": 301.42,
+"end": 305.165,
+"s0": 301.67,
+"s1": 304.82,
+"dialogue": false
+},
+{
+"i": 114,
+"text": "Ed è anche l'ex di Sofia.",
+"start": 305.165,
+"end": 307.105,
+"s0": 305.51,
+"s1": 306.58,
+"dialogue": false
+},
+{
+"i": 115,
+"text": "Lei continua:",
+"start": 307.105,
+"end": 308.655,
+"s0": 307.63,
+"s1": 308.19,
+"dialogue": false
+},
+{
+"i": 116,
+"text": "«Mi sta scrivendo di nuovo. Non lo sopporto. Continua a comportarsi come se fossi ancora interessata a lui.»",
+"start": 308.655,
+"end": 314.94,
+"s0": 309.12,
+"s1": 314.38,
+"dialogue": true
+},
+{
+"i": 117,
+"text": "«E io cosa c'entro?»",
+"start": 314.94,
+"end": 316.87,
+"s0": 315.5,
+"s1": 316.29,
+"dialogue": true
+},
+{
+"i": 118,
+"text": "Sofia sorride.",
+"start": 316.87,
+"end": 318.66,
+"s0": 317.45,
+"s1": 318.18,
+"dialogue": false
+},
+{
+"i": 119,
+"text": "«Potresti aiutarmi a fargli capire che sono andata avanti.»",
+"start": 318.66,
+"end": 322.8,
+"s0": 319.14,
+"s1": 322.05,
+"dialogue": true
+},
+{
+"i": 120,
+"text": "Capisci subito cosa intende.",
+"start": 322.8,
+"end": 325.375,
+"s0": 323.55,
+"s1": 324.73,
+"dialogue": false
+},
+{
+"i": 121,
+"text": "«Vuoi che facciamo finta di stare insieme?»",
+"start": 325.375,
+"end": 328.03,
+"s0": 326.02,
+"s1": 327.44,
+"dialogue": true
+},
+{
+"i": 122,
+"text": "«Solo per stasera. Dai, che problema c'è?»",
+"start": 328.03,
+"end": 332.14,
+"s0": 328.62,
+"s1": 331.46,
+"dialogue": true
+},
+{
+"i": 123,
+"text": "Dovresti rifiutare.",
+"start": 332.14,
+"end": 334.1,
+"s0": 332.82,
+"s1": 333.59,
+"dialogue": false
+},
+{
+"i": 124,
+"text": "Ma guardi la sala.",
+"start": 334.1,
+"end": 335.89,
+"s0": 334.61,
+"s1": 335.46,
+"dialogue": false
+},
+{
+"i": 125,
+"text": "Tutti vi stanno osservando.",
+"start": 335.89,
+"end": 338.2,
+"s0": 336.32,
+"s1": 337.6,
+"dialogue": false
+},
+{
+"i": 126,
+"text": "Lorenzo è dall'altra parte della stanza.",
+"start": 338.2,
+"end": 340.9,
+"s0": 338.8,
+"s1": 340.44,
+"dialogue": false
+},
+{
+"i": 127,
+"text": "E sta guardando proprio voi due.",
+"start": 340.9,
+"end": 343.575,
+"s0": 341.36,
+"s1": 343.0,
+"dialogue": false
+},
+{
+"i": 128,
+"text": "Quindi accetti.",
+"start": 343.575,
+"end": 345.315,
+"s0": 344.15,
+"s1": 344.72,
+"dialogue": false
+},
+{
+"i": 129,
+"text": "Sofia pubblica una storia.",
+"start": 345.315,
+"end": 347.53,
+"s0": 345.91,
+"s1": 347.03,
+"dialogue": false
+},
+{
+"i": 130,
+"text": "Una vostra foto.",
+"start": 347.53,
+"end": 349.34,
+"s0": 348.03,
+"s1": 348.75,
+"dialogue": false
+},
+{
+"i": 131,
+"text": "Sopra scrive:",
+"start": 349.34,
+"end": 351.085,
+"s0": 349.93,
+"s1": 350.71,
+"dialogue": false
+},
+{
+"i": 132,
+"text": "«Finalmente qualcuno che mi capisce.»",
+"start": 351.085,
+"end": 353.81,
+"s0": 351.46,
+"s1": 353.24,
+"dialogue": true
+},
+{
+"i": 133,
+"text": "Nel giro di pochi minuti arrivano centinaia di reazioni.",
+"start": 353.81,
+"end": 357.86,
+"s0": 354.38,
+"s1": 357.36,
+"dialogue": false
+},
+{
+"i": 134,
+"text": "Lorenzo se ne va dalla festa.",
+"start": 357.86,
+"end": 360.025,
+"s0": 358.36,
+"s1": 359.46,
+"dialogue": false
+},
+{
+"i": 135,
+"text": "Sofia guarda il telefono e sorride.",
+"start": 360.025,
+"end": 362.515,
+"s0": 360.59,
+"s1": 361.97,
+"dialogue": false
+},
+{
+"i": 136,
+"text": "Tu pensi che stia sorridendo per te.",
+"start": 362.515,
+"end": 365.05,
+"s0": 363.06,
+"s1": 364.52,
+"dialogue": false
+},
+{
+"i": 137,
+"text": "Non è così.",
+"start": 365.05,
+"end": 366.61,
+"s0": 365.58,
+"s1": 366.0,
+"dialogue": false
+},
+{
+"i": 138,
+"text": "Lunedì mattina sei in corridoio.",
+"start": 366.61,
+"end": 369.2,
+"s0": 367.22,
+"s1": 368.74,
+"dialogue": false
+},
+{
+"i": 139,
+"text": "Sofia è vicino alle macchinette con due sue amiche.",
+"start": 369.2,
+"end": 372.055,
+"s0": 369.66,
+"s1": 371.59,
+"dialogue": false
+},
+{
+"i": 140,
+"text": "Ti avvicini per salutarla.",
+"start": 372.055,
+"end": 374.06,
+"s0": 372.52,
+"s1": 373.49,
+"dialogue": false
+},
+{
+"i": 141,
+"text": "Ma prima di raggiungerle, senti una conversazione.",
+"start": 374.06,
+"end": 377.49,
+"s0": 374.63,
+"s1": 376.92,
+"dialogue": false
+},
+{
+"i": 142,
+"text": "«Allora? Tu e Nico state insieme?»",
+"start": 377.49,
+"end": 380.485,
+"s0": 378.06,
+"s1": 379.99,
+"dialogue": true
+},
+{
+"i": 143,
+"text": "Sofia ride.",
+"start": 380.485,
+"end": 381.735,
+"s0": 380.98,
+"s1": 381.61,
+"dialogue": false
+},
+{
+"i": 144,
+"text": "«Ma no, dai.»",
+"start": 381.735,
+"end": 383.835,
+"s0": 381.86,
+"s1": 383.4,
+"dialogue": true
+},
+{
+"i": 145,
+"text": "«Però alla festa sembravate una coppia.»",
+"start": 383.835,
+"end": 386.23,
+"s0": 384.27,
+"s1": 385.72,
+"dialogue": true
+},
+{
+"i": 146,
+"text": "«Mi serviva solo per far ingelosire Lorenzo. E ha funzionato benissimo.»",
+"start": 386.23,
+"end": 391.115,
+"s0": 386.74,
+"s1": 390.51,
+"dialogue": true
+},
+{
+"i": 147,
+"text": "Le sue amiche scoppiano a ridere.",
+"start": 391.115,
+"end": 393.28,
+"s0": 391.72,
+"s1": 392.88,
+"dialogue": false
+},
+{
+"i": 148,
+"text": "«E Nico? Ci è cascato?»",
+"start": 393.28,
+"end": 395.515,
+"s0": 393.68,
+"s1": 394.96,
+"dialogue": true
+},
+{
+"i": 149,
+"text": "«Secondo te?»",
+"start": 395.515,
+"end": 397.465,
+"s0": 396.07,
+"s1": 396.84,
+"dialogue": true
+},
+{
+"i": 150,
+"text": "Non senti più il resto.",
+"start": 397.465,
+"end": 399.49,
+"s0": 398.09,
+"s1": 398.98,
+"dialogue": false
+},
+{
+"i": 151,
+"text": "Ti allontani senza farti vedere.",
+"start": 399.49,
+"end": 401.78,
+"s0": 400.0,
+"s1": 401.2,
+"dialogue": false
+},
+{
+"i": 152,
+"text": "Dopo qualche minuto Sofia ti scrive.",
+"start": 401.78,
+"end": 404.825,
+"s0": 402.36,
+"s1": 404.34,
+"dialogue": false
+},
+{
+"i": 153,
+"text": "«Ehi, stasera ci sei?»",
+"start": 404.825,
+"end": 407.055,
+"s0": 405.31,
+"s1": 406.45,
+"dialogue": true
+},
+{
+"i": 154,
+"text": "La fissi per qualche secondo.",
+"start": 407.055,
+"end": 409.13,
+"s0": 407.66,
+"s1": 408.77,
+"dialogue": false
+},
+{
+"i": 155,
+"text": "Poi rispondi:",
+"start": 409.13,
+"end": 410.69,
+"s0": 409.49,
+"s1": 410.19,
+"dialogue": false
+},
+{
+"i": 156,
+"text": "«Lascia perdere.»",
+"start": 410.69,
+"end": 412.33,
+"s0": 411.19,
+"s1": 411.82,
+"dialogue": true
+},
+{
+"i": 157,
+"text": "Lei visualizza.",
+"start": 412.33,
+"end": 414.005,
+"s0": 412.84,
+"s1": 413.55,
+"dialogue": false
+},
+{
+"i": 158,
+"text": "«Ma che ti prende?»",
+"start": 414.005,
+"end": 415.755,
+"s0": 414.46,
+"s1": 415.22,
+"dialogue": true
+},
+{
+"i": 159,
+"text": "«Lo sai benissimo.»",
+"start": 415.755,
+"end": 417.62,
+"s0": 416.29,
+"s1": 417.1,
+"dialogue": true
+},
+{
+"i": 160,
+"text": "Passano trenta secondi.",
+"start": 417.62,
+"end": 419.58,
+"s0": 418.14,
+"s1": 419.22,
+"dialogue": false
+},
+{
+"i": 161,
+"text": "«Nico, non ti ho mai detto che stavamo insieme. Non montarti la testa.»",
+"start": 419.58,
+"end": 425.12,
+"s0": 419.94,
+"s1": 424.48,
+"dialogue": true
+},
+{
+"i": 162,
+"text": "Non rispondi.",
+"start": 425.12,
+"end": 426.97,
+"s0": 425.76,
+"s1": 426.41,
+"dialogue": false
+},
+{
+"i": 163,
+"text": "Ma non è finita.",
+"start": 426.97,
+"end": 428.61,
+"s0": 427.53,
+"s1": 428.26,
+"dialogue": false
+},
+{
+"i": 164,
+"text": "Poco dopo, Lorenzo ti ferma in corridoio.",
+"start": 428.61,
+"end": 431.73,
+"s0": 428.96,
+"s1": 431.35,
+"dialogue": false
+},
+{
+"i": 165,
+"text": "«Allora, nuovo arrivato.»",
+"start": 431.73,
+"end": 433.6,
+"s0": 432.11,
+"s1": 433.19,
+"dialogue": true
+},
+{
+"i": 166,
+"text": "«Che vuoi?»",
+"start": 433.6,
+"end": 434.77,
+"s0": 434.01,
+"s1": 434.4,
+"dialogue": true
+},
+{
+"i": 167,
+"text": "Lui sorride.",
+"start": 434.77,
+"end": 436.02,
+"s0": 435.14,
+"s1": 435.71,
+"dialogue": false
+},
+{
+"i": 168,
+"text": "«Niente. Volevo solo ringraziarti.»",
+"start": 436.02,
+"end": 438.49,
+"s0": 436.33,
+"s1": 438.06,
+"dialogue": true
+},
+{
+"i": 169,
+"text": "«Per cosa?»",
+"start": 438.49,
+"end": 439.79,
+"s0": 438.92,
+"s1": 439.35,
+"dialogue": true
+},
+{
+"i": 170,
+"text": "«Per avermi fatto capire quanto facilmente Sofia possa usare qualcuno.»",
+"start": 439.79,
+"end": 444.085,
+"s0": 440.23,
+"s1": 443.53,
+"dialogue": true
+},
+{
+"i": 171,
+"text": "Poi se ne va.",
+"start": 444.085,
+"end": 445.6,
+"s0": 444.64,
+"s1": 445.14,
+"dialogue": false
+},
+{
+"i": 172,
+"text": "Non sai cosa ti dà più fastidio.",
+"start": 445.6,
+"end": 448.31,
+"s0": 446.06,
+"s1": 447.88,
+"dialogue": false
+},
+{
+"i": 173,
+"text": "Che Sofia ti abbia usato?",
+"start": 448.31,
+"end": 450.13,
+"s0": 448.74,
+"s1": 449.89,
+"dialogue": false
+},
+{
+"i": 174,
+"text": "O che Lorenzo abbia ragione?",
+"start": 450.13,
+"end": 452.13,
+"s0": 450.37,
+"s1": 451.48,
+"dialogue": false
+},
+{
+"i": 175,
+"text": "Martedì.",
+"start": 452.13,
+"end": 453.71,
+"s0": 452.78,
+"s1": 453.16,
+"dialogue": false
+},
+{
+"i": 176,
+"text": "La tua foto alla festa è ancora in giro.",
+"start": 453.71,
+"end": 456.415,
+"s0": 454.26,
+"s1": 456.08,
+"dialogue": false
+},
+{
+"i": 177,
+"text": "Qualcuno crea un meme con una tua vecchia fotografia e quella nuova.",
+"start": 456.415,
+"end": 460.8,
+"s0": 456.75,
+"s1": 460.44,
+"dialogue": false
+},
+{
+"i": 178,
+"text": "La didascalia dice:",
+"start": 460.8,
+"end": 462.445,
+"s0": 461.16,
+"s1": 462.24,
+"dialogue": false
+},
+{
+"i": 179,
+"text": "«Aggiornamento disponibile: Nico due punto zero.»",
+"start": 462.445,
+"end": 466.065,
+"s0": 462.65,
+"s1": 465.53,
+"dialogue": true
+},
+{
+"i": 180,
+"text": "All'inizio ridi anche tu.",
+"start": 466.065,
+"end": 468.52,
+"s0": 466.6,
+"s1": 467.87,
+"dialogue": false
+},
+{
+"i": 181,
+"text": "Poi iniziano i commenti.",
+"start": 468.52,
+"end": 470.79,
+"s0": 469.17,
+"s1": 470.36,
+"dialogue": false
+},
+{
+"i": 182,
+"text": "C'è chi dice che sei un'altra persona.",
+"start": 470.79,
+"end": 473.11,
+"s0": 471.22,
+"s1": 472.85,
+"dialogue": false
+},
+{
+"i": 183,
+"text": "Chi sostiene che usi filtri.",
+"start": 473.11,
+"end": 474.88,
+"s0": 473.37,
+"s1": 474.62,
+"dialogue": false
+},
+{
+"i": 184,
+"text": "Chi vuole sapere cosa hai fatto.",
+"start": 474.88,
+"end": 476.695,
+"s0": 475.14,
+"s1": 476.47,
+"dialogue": false
+},
+{
+"i": 185,
+"text": "E chi continua a chiederti se Sofia sia davvero la tua ragazza.",
+"start": 476.695,
+"end": 480.745,
+"s0": 476.92,
+"s1": 480.3,
+"dialogue": false
+},
+{
+"i": 186,
+"text": "A scuola, ogni volta che entri in una stanza, qualcuno ha già il telefono in mano.",
+"start": 480.745,
+"end": 485.165,
+"s0": 481.19,
+"s1": 484.72,
+"dialogue": false
+},
+{
+"i": 187,
+"text": "Non puoi più fare una cosa senza che diventi una storia.",
+"start": 485.165,
+"end": 489.275,
+"s0": 485.61,
+"s1": 488.58,
+"dialogue": false
+},
+{
+"i": 188,
+"text": "Leo non ti scrive da due giorni.",
+"start": 489.275,
+"end": 491.96,
+"s0": 489.97,
+"s1": 491.52,
+"dialogue": false
+},
+{
+"i": 189,
+"text": "Alla fine lo trovi fuori da scuola.",
+"start": 491.96,
+"end": 494.615,
+"s0": 492.4,
+"s1": 493.89,
+"dialogue": false
+},
+{
+"i": 190,
+"text": "«Oh, tutto a posto?»",
+"start": 494.615,
+"end": 496.51,
+"s0": 495.34,
+"s1": 496.07,
+"dialogue": true
+},
+{
+"i": 191,
+"text": "Lui ti guarda.",
+"start": 496.51,
+"end": 498.07,
+"s0": 496.95,
+"s1": 497.59,
+"dialogue": false
+},
+{
+"i": 192,
+"text": "«Adesso ti ricordi che esisto?»",
+"start": 498.07,
+"end": 500.335,
+"s0": 498.55,
+"s1": 499.85,
+"dialogue": true
+},
+{
+"i": 193,
+"text": "«Dai, non fare così.»",
+"start": 500.335,
+"end": 502.155,
+"s0": 500.82,
+"s1": 501.74,
+"dialogue": true
+},
+{
+"i": 194,
+"text": "«Non faccio così. È che quando ti cercavo io, non avevi tempo. Adesso che ti stanno tutti dietro, hai bisogno di un amico?»",
+"start": 502.155,
+"end": 509.395,
+"s0": 502.57,
+"s1": 509.02,
+"dialogue": true
+},
+{
+"i": 195,
+"text": "Rimani in silenzio.",
+"start": 509.395,
+"end": 511.085,
+"s0": 509.77,
+"s1": 510.62,
+"dialogue": false
+},
+{
+"i": 196,
+"text": "Lui prende lo zaino.",
+"start": 511.085,
+"end": 512.89,
+"s0": 511.55,
+"s1": 512.42,
+"dialogue": false
+},
+{
+"i": 197,
+"text": "«Ci vediamo, Nico.»",
+"start": 512.89,
+"end": 514.38,
+"s0": 513.36,
+"s1": 514.0,
+"dialogue": true
+},
+{
+"i": 198,
+"text": "E se ne va.",
+"start": 514.38,
+"end": 515.77,
+"s0": 514.76,
+"s1": 515.24,
+"dialogue": false
+},
+{
+"i": 199,
+"text": "Quella sera torni a casa.",
+"start": 515.77,
+"end": 518.305,
+"s0": 516.3,
+"s1": 517.87,
+"dialogue": false
+},
+{
+"i": 200,
+"text": "L'app è ancora sul telefono.",
+"start": 518.305,
+"end": 520.58,
+"s0": 518.74,
+"s1": 520.12,
+"dialogue": false
+},
+{
+"i": 201,
+"text": "Un giorno e dodici ore rimanenti.",
+"start": 520.58,
+"end": 523.565,
+"s0": 521.04,
+"s1": 523.08,
+"dialogue": false
+},
+{
+"i": 202,
+"text": "Per la prima volta, speri che il tempo passi più lentamente.",
+"start": 523.565,
+"end": 527.535,
+"s0": 524.05,
+"s1": 526.99,
+"dialogue": false
+},
+{
+"i": 203,
+"text": "Venerdì sera.",
+"start": 527.535,
+"end": 529.315,
+"s0": 528.08,
+"s1": 528.82,
+"dialogue": false
+},
+{
+"i": 204,
+"text": "Sono quasi le undici e cinquantatré.",
+"start": 529.315,
+"end": 531.75,
+"s0": 529.81,
+"s1": 531.41,
+"dialogue": false
+},
+{
+"i": 205,
+"text": "Sei di nuovo alla festa di Matteo.",
+"start": 531.75,
+"end": 534.005,
+"s0": 532.09,
+"s1": 533.58,
+"dialogue": false
+},
+{
+"i": 206,
+"text": "Sofia è lì.",
+"start": 534.005,
+"end": 535.5,
+"s0": 534.43,
+"s1": 535.11,
+"dialogue": false
+},
+{
+"i": 207,
+"text": "Ti vede, ma non viene a salutarti.",
+"start": 535.5,
+"end": 538.255,
+"s0": 535.89,
+"s1": 537.87,
+"dialogue": false
+},
+{
+"i": 208,
+"text": "È impegnata a parlare con Lorenzo.",
+"start": 538.255,
+"end": 540.59,
+"s0": 538.64,
+"s1": 540.16,
+"dialogue": false
+},
+{
+"i": 209,
+"text": "A un certo punto lui le mette un braccio intorno alle spalle.",
+"start": 540.59,
+"end": 543.615,
+"s0": 541.02,
+"s1": 543.2,
+"dialogue": false
+},
+{
+"i": 210,
+"text": "Lei non si allontana.",
+"start": 543.615,
+"end": 545.495,
+"s0": 544.03,
+"s1": 545.03,
+"dialogue": false
+},
+{
+"i": 211,
+"text": "Guardi il telefono.",
+"start": 545.495,
+"end": 547.18,
+"s0": 545.96,
+"s1": 546.77,
+"dialogue": false
+},
+{
+"i": 212,
+"text": "Il video di cui abbiamo parlato all'inizio è appena stato pubblicato.",
+"start": 547.18,
+"end": 550.89,
+"s0": 547.59,
+"s1": 550.48,
+"dialogue": false
+},
+{
+"i": 213,
+"text": "Sofia ride davanti alla telecamera.",
+"start": 550.89,
+"end": 553.305,
+"s0": 551.3,
+"s1": 552.82,
+"dialogue": false
+},
+{
+"i": 214,
+"text": "«Era solo per far ingelosire Lorenzo.»",
+"start": 553.305,
+"end": 555.78,
+"s0": 553.79,
+"s1": 555.41,
+"dialogue": true
+},
+{
+"i": 215,
+"text": "Leggi i commenti.",
+"start": 555.78,
+"end": 557.635,
+"s0": 556.15,
+"s1": 557.02,
+"dialogue": false
+},
+{
+"i": 216,
+"text": "«Povero Nico.»",
+"start": 557.635,
+"end": 559.33,
+"s0": 558.25,
+"s1": 558.97,
+"dialogue": true
+},
+{
+"i": 217,
+"text": "«Ma davvero pensava che lei fosse interessata?»",
+"start": 559.33,
+"end": 562.015,
+"s0": 559.69,
+"s1": 561.52,
+"dialogue": true
+},
+{
+"i": 218,
+"text": "«Che figura.»",
+"start": 562.015,
+"end": 563.78,
+"s0": 562.51,
+"s1": 563.32,
+"dialogue": true
+},
+{
+"i": 219,
+"text": "Il tuo telefono vibra.",
+"start": 563.78,
+"end": 565.68,
+"s0": 564.24,
+"s1": 565.21,
+"dialogue": false
+},
+{
+"i": 220,
+"text": "Ti restano trenta secondi.",
+"start": 565.68,
+"end": 567.81,
+"s0": 566.15,
+"s1": 567.29,
+"dialogue": false
+},
+{
+"i": 221,
+"text": "Vai in bagno.",
+"start": 567.81,
+"end": 569.48,
+"s0": 568.33,
+"s1": 568.92,
+"dialogue": false
+},
+{
+"i": 222,
+"text": "Ti guardi allo specchio.",
+"start": 569.48,
+"end": 571.255,
+"s0": 570.04,
+"s1": 570.85,
+"dialogue": false
+},
+{
+"i": 223,
+"text": "Per sette giorni hai avuto tutto quello che volevi.",
+"start": 571.255,
+"end": 574.92,
+"s0": 571.66,
+"s1": 574.47,
+"dialogue": false
+},
+{
+"i": 224,
+"text": "Eppure, in quel momento, vorresti soltanto tornare indietro.",
+"start": 574.92,
+"end": 578.895,
+"s0": 575.37,
+"s1": 578.42,
+"dialogue": false
+},
+{
+"i": 225,
+"text": "Dieci secondi.",
+"start": 578.895,
+"end": 580.56,
+"s0": 579.37,
+"s1": 580.02,
+"dialogue": false
+},
+{
+"i": 226,
+"text": "Il tuo viso inizia a cambiare.",
+"start": 580.56,
+"end": 583.02,
+"s0": 581.1,
+"s1": 582.46,
+"dialogue": false
+},
+{
+"i": 227,
+"text": "Tre.",
+"start": 583.02,
+"end": 584.15,
+"s0": 583.58,
+"s1": 583.81,
+"dialogue": false
+},
+{
+"i": 228,
+"text": "Due.",
+"start": 584.15,
+"end": 585.12,
+"s0": 584.49,
+"s1": 584.8,
+"dialogue": false
+},
+{
+"i": 229,
+"text": "Uno.",
+"start": 585.12,
+"end": 585.925,
+"s0": 585.44,
+"s1": 585.66,
+"dialogue": false
+},
+{
+"i": 230,
+"text": "Lo specchio ti restituisce il tuo vecchio volto.",
+"start": 585.925,
+"end": 589.395,
+"s0": 586.19,
+"s1": 588.99,
+"dialogue": false
+},
+{
+"i": 231,
+"text": "La trasformazione è finita.",
+"start": 589.395,
+"end": 591.525,
+"s0": 589.8,
+"s1": 590.98,
+"dialogue": false
+},
+{
+"i": 232,
+"text": "Torni in sala.",
+"start": 591.525,
+"end": 593.005,
+"s0": 592.07,
+"s1": 592.7,
+"dialogue": false
+},
+{
+"i": 233,
+"text": "Qualcuno ti guarda.",
+"start": 593.005,
+"end": 594.76,
+"s0": 593.31,
+"s1": 594.35,
+"dialogue": false
+},
+{
+"i": 234,
+"text": "Una ragazza sussurra:",
+"start": 594.76,
+"end": 596.56,
+"s0": 595.17,
+"s1": 596.37,
+"dialogue": false
+},
+{
+"i": 235,
+"text": "«Aspetta... ma non era Nico?»",
+"start": 596.56,
+"end": 598.44,
+"s0": 596.75,
+"s1": 598.04,
+"dialogue": true
+},
+{
+"i": 236,
+"text": "Un altro ride.",
+"start": 598.44,
+"end": 599.86,
+"s0": 598.84,
+"s1": 599.47,
+"dialogue": false
+},
+{
+"i": 237,
+"text": "Sofia ti osserva per un secondo.",
+"start": 599.86,
+"end": 602.29,
+"s0": 600.25,
+"s1": 602.02,
+"dialogue": false
+},
+{
+"i": 238,
+"text": "Poi torna a parlare con Lorenzo.",
+"start": 602.29,
+"end": 604.3,
+"s0": 602.56,
+"s1": 603.85,
+"dialogue": false
+},
+{
+"i": 239,
+"text": "Nessuno ti ferma.",
+"start": 604.3,
+"end": 605.865,
+"s0": 604.75,
+"s1": 605.53,
+"dialogue": false
+},
+{
+"i": 240,
+"text": "Nessuno ti chiede cosa sia successo.",
+"start": 605.865,
+"end": 608.37,
+"s0": 606.2,
+"s1": 607.94,
+"dialogue": false
+},
+{
+"i": 241,
+"text": "La festa continua come se niente fosse.",
+"start": 608.37,
+"end": 611.005,
+"s0": 608.8,
+"s1": 610.54,
+"dialogue": false
+},
+{
+"i": 242,
+"text": "Lunedì mattina.",
+"start": 611.005,
+"end": 612.89,
+"s0": 611.47,
+"s1": 612.58,
+"dialogue": false
+},
+{
+"i": 243,
+"text": "Sei seduto in fondo alla classe.",
+"start": 612.89,
+"end": 615.165,
+"s0": 613.2,
+"s1": 614.8,
+"dialogue": false
+},
+{
+"i": 244,
+"text": "Il tuo profilo Instagram sta perdendo follower.",
+"start": 615.165,
+"end": 617.845,
+"s0": 615.53,
+"s1": 617.44,
+"dialogue": false
+},
+{
+"i": 245,
+"text": "Il video di Sofia ha superato centomila visualizzazioni.",
+"start": 617.845,
+"end": 621.535,
+"s0": 618.25,
+"s1": 621.01,
+"dialogue": false
+},
+{
+"i": 246,
+"text": "Leo è seduto dall'altra parte dell'aula.",
+"start": 621.535,
+"end": 624.14,
+"s0": 622.06,
+"s1": 623.95,
+"dialogue": false
+},
+{
+"i": 247,
+"text": "Non vi parlate più.",
+"start": 624.14,
+"end": 625.49,
+"s0": 624.33,
+"s1": 625.06,
+"dialogue": false
+},
+{
+"i": 248,
+"text": "Tutto è tornato come prima.",
+"start": 625.49,
+"end": 627.535,
+"s0": 625.92,
+"s1": 627.15,
+"dialogue": false
+},
+{
+"i": 249,
+"text": "O almeno, quasi tutto.",
+"start": 627.535,
+"end": 629.705,
+"s0": 627.92,
+"s1": 629.4,
+"dialogue": false
+},
+{
+"i": 250,
+"text": "Mentre stai per spegnere il telefono, ricevi una notifica.",
+"start": 629.705,
+"end": 633.275,
+"s0": 630.01,
+"s1": 632.99,
+"dialogue": false
+},
+{
+"i": 251,
+"text": "È l'app.",
+"start": 633.275,
+"end": 634.465,
+"s0": 633.56,
+"s1": 634.05,
+"dialogue": false
+},
+{
+"i": 252,
+"text": "«La tua prova è terminata.»",
+"start": 634.465,
+"end": 636.62,
+"s0": 634.88,
+"s1": 636.26,
+"dialogue": true
+},
+{
+"i": 253,
+"text": "Sotto appare una nuova domanda.",
+"start": 636.62,
+"end": 638.91,
+"s0": 636.98,
+"s1": 638.55,
+"dialogue": false
+},
+{
+"i": 254,
+"text": "«Vuoi assegnare la prossima trasformazione a qualcun altro?»",
+"start": 638.91,
+"end": 642.56,
+"s0": 639.27,
+"s1": 642.09,
+"dialogue": true
+},
+{
+"i": 255,
+"text": "Non tocchi niente.",
+"start": 642.56,
+"end": 644.065,
+"s0": 643.03,
+"s1": 643.72,
+"dialogue": false
+},
+{
+"i": 256,
+"text": "Blocchi lo schermo.",
+"start": 644.065,
+"end": 645.475,
+"s0": 644.41,
+"s1": 645.15,
+"dialogue": false
+},
+{
+"i": 257,
+"text": "Ma, qualche banco più avanti, un ragazzo del primo anno sta fissando il proprio telefono.",
+"start": 645.475,
+"end": 651.38,
+"s0": 645.8,
+"s1": 650.93,
+"dialogue": false
+},
+{
+"i": 258,
+"text": "È uno di quelli che nessuno nota.",
+"start": 651.38,
+"end": 653.62,
+"s0": 651.83,
+"s1": 653.17,
+"dialogue": false
+},
+{
+"i": 259,
+"text": "Apre una pubblicità.",
+"start": 653.62,
+"end": 655.335,
+"s0": 654.07,
+"s1": 654.93,
+"dialogue": false
+},
+{
+"i": 260,
+"text": "La stessa che avevi visto tu.",
+"start": 655.335,
+"end": 657.47,
+"s0": 655.74,
+"s1": 656.98,
+"dialogue": false
+},
+{
+"i": 261,
+"text": "«Vuoi diventare il ragazzo più attraente della scuola?»",
+"start": 657.47,
+"end": 660.75,
+"s0": 657.96,
+"s1": 660.3,
+"dialogue": true
+},
+{
+"i": 262,
+"text": "Esita.",
+"start": 660.75,
+"end": 661.895,
+"s0": 661.2,
+"s1": 661.54,
+"dialogue": false
+},
+{
+"i": 263,
+"text": "Poi guarda i suoi compagni.",
+"start": 661.895,
+"end": 663.935,
+"s0": 662.25,
+"s1": 663.53,
+"dialogue": false
+},
+{
+"i": 264,
+"text": "Nessuno lo sta guardando.",
+"start": 663.935,
+"end": 665.715,
+"s0": 664.34,
+"s1": 665.34,
+"dialogue": false
+},
+{
+"i": 265,
+"text": "Quindi preme sì.",
+"start": 665.715,
+"end": 667.39,
+"s0": 666.09,
+"s1": 666.89,
+"dialogue": false
+},
+{
+"i": 266,
+"text": "Lo schermo diventa nero.",
+"start": 667.39,
+"end": 669.24,
+"s0": 667.89,
+"s1": 668.82,
+"dialogue": false
+},
+{
+"i": 267,
+"text": "E compare una nuova scritta.",
+"start": 669.24,
+"end": 671.29,
+"s0": 669.66,
+"s1": 671.0,
+"dialogue": false
+},
+{
+"i": 268,
+"text": "«Nuova trasformazione attivata.»",
+"start": 671.29,
+"end": 673.93,
+"s0": 671.58,
+"s1": 673.3,
+"dialogue": true
+},
+{
+"i": 269,
+"text": "Perché, a quanto pare, non eri il primo.",
+"start": 673.93,
+"end": 676.8,
+"s0": 674.56,
+"s1": 676.41,
+"dialogue": false
+},
+{
+"i": 270,
+"text": "E non sarai nemmeno l'ultimo.",
+"start": 676.8,
+"end": 678.855,
+"s0": 677.19,
+"s1": 678.35,
+"dialogue": false
+},
+{
+"i": 271,
+"text": "E tu?",
+"start": 678.855,
+"end": 680.025,
+"s0": 679.36,
+"s1": 679.58,
+"dialogue": false
+},
+{
+"i": 272,
+"text": "Accetteresti di diventare il ragazzo più attraente della scuola, sapendo che tutto potrebbe finire così?",
+"start": 680.025,
+"end": 685.76,
+"s0": 680.47,
+"s1": 685.29,
+"dialogue": false
+},
+{
+"i": 273,
+"text": "Scrivi la tua risposta nei commenti.",
+"start": 685.76,
+"end": 687.63,
+"s0": 686.23,
+"s1": 687.58,
+"dialogue": false
+}
+]
+}
