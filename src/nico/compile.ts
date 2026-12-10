@@ -14,6 +14,7 @@
 import type {ShotSpec} from '../style/Stage';
 import type {ActorSpec} from '../style/Actor';
 import {HEAD_TOP} from '../style/Actor';
+import {ENVS} from '../style/envs';
 import type {CamKey, CamSpec} from '../style/camera';
 import type {Arms, Face, Prop} from '../style/characterCanvas';
 import {LOOKS} from '../style/characterCanvas';
@@ -73,9 +74,15 @@ const hashN = (n: number) => { const s = Math.sin(n * 91.7 + 3.1) * 43758.5453; 
 const inB = (p: Pt, m: SetMeta) => p[0] >= m.bounds[0] && p[0] <= m.bounds[1] && p[1] >= m.bounds[2] && p[1] <= m.bounds[3];
 const clampB = (p: Pt, m: SetMeta): Pt => [clamp(p[0], m.bounds[0], m.bounds[1]), clamp(p[1], m.bounds[2], m.bounds[3])];
 const DEFAULT_AZ: Record<string, number> = {aula: 180, corridoio: 0, ingresso: 0, cameraNico: 0, bagnoNico: 0, bagnoMatteo: 0, casaMatteo: 0};
-const TONES: Record<string, {saturation?: number; contrast?: number; vignette?: number; exposure?: number}> = {
-  cool: {saturation: 0.86}, rich: {saturation: 1.06, contrast: 1.12}, tense: {contrast: 1.2, vignette: 0.8, saturation: 0.8},
-  final: {saturation: 0.72, contrast: 1.16, vignette: 0.8}, dark: {exposure: 0.9, vignette: 0.82, saturation: 0.85},
+const TONES: Record<string, {sat?: number; contrast?: number; vignette?: number}> = {
+  cool: {sat: 1.0}, rich: {sat: 1.12, contrast: 1.12}, tense: {sat: 0.9, contrast: 1.2, vignette: 0.8},
+  final: {sat: 0.8, contrast: 1.16, vignette: 0.8}, dark: {sat: 0.85, vignette: 0.82},
+};
+/** story-phase tone = multiplier on the set's own saturation (never an absolute override that would leave the measured palette band) */
+const gradeOf = (env: string, t?: {sat?: number; contrast?: number; vignette?: number}) => {
+  if (!t) return undefined;
+  const base = (ENVS as unknown as Record<string, {grade: {saturation?: number}}>)[env]?.grade?.saturation ?? 1;
+  return {saturation: base * (t.sat ?? 1), ...(t.contrast ? {contrast: t.contrast} : {}), ...(t.vignette ? {vignette: t.vignette} : {})};
 };
 
 function spotOf(env: string, ref: string | Pt | undefined, fb?: Pt): Pt {
@@ -223,22 +230,22 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
     }
   } else if (b.fr === 'mirror') {
     const x0 = P0[0];
-    const camX = x0 + 0.55;
-    const zc = 0.85;
-    const mz = -2.38, z0 = P0[1];
-    const zv = mz - (z0 - mz); // virtual image depth
-    const tt = (zc - (mz + 0.08)) / (zc - zv);
+    const camX = x0 + 0.8;
+    const zc = 1.5;
+    const mz = -2.37, z0 = P0[1];
+    const zv = mz - (z0 - mz); // depth of the virtual image
+    const tt = (zc - (mz + 0.07)) / (zc - zv);
     const xr = camX + (x0 - camX) * tt;
     const yr = 1.46 + (1.55 - 1.46) * tt;
     const sc = tt;
-    f = norm([0 - camX * 0.1, -1]);
-    fov = b.fov ?? 31; dof = 18;
-    a = {pos: [camX, 1.46, zc], look: [x0 + 0.1, 1.5, mz], fov};
+    f = [-0.2, -1];
+    fov = b.fov ?? 33; dof = 18;
+    a = {pos: [camX, 1.46, zc], look: [xr - 0.05, 1.5, mz], fov};
     const mv = pickMove(i, seed, ctx.prevCam, b.cam ?? 'push');
     const {b: B, handheld} = moveCam(a, mv, dur, m);
     kind = mv as typeof kind;
-    camSpec = {a, b: B, handheld: Math.max(0.3, handheld), dof, seed, focus: [{t: 0, p: [xr, yr, mz + 0.08]}]};
-    reflect = {look: who1 ?? who0, at: [xr, mz + 0.08], y: yr - 1.55 * sc, scale: sc, focus: true, legs: false, seed: seed + 9};
+    camSpec = {a, b: B, handheld: Math.max(0.3, handheld), dof, seed, focus: [{t: 0, p: [xr, yr, mz + 0.07]}]};
+    reflect = {look: who1 ?? who0, at: [xr, mz + 0.07], y: yr - 1.55 * sc, scale: sc, focus: true, legs: false, seed: seed + 9};
   } else if (b.fr === 'phone') {
     const c = clampB(placeBehind(P0, f, 2.2), m);
     a = {pos: [c[0], 1.3, c[1]], look: [P0[0], 1.25, P0[1]], fov: 34};
@@ -329,7 +336,7 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
 
   const shot: ShotSpec = {
     env: b.env as ShotSpec['env'], dur, cam: camSpec, actors, light,
-    tod: b.tod, grade: tone,
+    tod: b.tod, grade: gradeOf(b.env, tone),
     fadeIn: b.tr === 'fade' ? 10 : undefined, whipIn: b.tr === 'whip' ? 6 : undefined,
   };
   return {kind: b.fr === 'phone' ? 'phone' : 'stage', shot, inner, phone: b.ph, hand: b.hand ?? 'one', camKind: String(kind)};

@@ -78,6 +78,9 @@ export interface Look {
   size?: number;
 }
 
+/** Episode-level switch: `grounded` removes comic marks (sweat, tears, veins, question marks, sparkles) — dark teen drama, not manga. Default off = kit unchanged. */
+export const CHAR_OPTS = {grounded: false};
+
 /** Generic cast presets (change freely – this is a kit, not a story). */
 export const LOOKS: Record<string, Look> = {
   curlKid: {hair: 'curl', hairColor: '#2a2438', top: 'hoodie', topColor: '#e3a020', pants: '#3d5e93', backpack: true},
@@ -1163,7 +1166,7 @@ export function drawCharacter(canvas: HTMLCanvasElement, look: Look, s: CharStat
     const ex: Ex = ft <= 0 ? exA : {
       lid: lerp(exA.lid, exB.lid, ft), browY: lerp(exA.browY, exB.browY, ft), tilt: lerp(exA.tilt, exB.tilt, ft),
       browR: lerp(exA.browR ?? 0, exB.browR ?? 0, ft), mouth: pick.mouth, closed: pick.closed,
-      wink: pick.wink, sparkle: pick.sparkle, tears: pick.tears, sweat: pick.sweat, vein: pick.vein, streams: pick.streams, eyes: pick.eyes, fx: pick.fx,
+      wink: pick.wink, sparkle: CHAR_OPTS.grounded ? undefined : pick.sparkle, tears: CHAR_OPTS.grounded ? undefined : pick.tears, sweat: CHAR_OPTS.grounded ? undefined : pick.sweat, vein: CHAR_OPTS.grounded ? undefined : pick.vein, streams: CHAR_OPTS.grounded ? undefined : pick.streams, eyes: pick.eyes, fx: CHAR_OPTS.grounded ? undefined : pick.fx,
       flush: lerp(exA.flush ?? 0, exB.flush ?? 0, ft),
     };
     // v7: head yaw = gaze + body facing; features may travel further (3/4 -> near profile) and the face narrows more

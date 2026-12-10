@@ -247,8 +247,8 @@ const SkinHand: React.FC<{skin: string; hand: 'one' | 'two'; tip: {x: number; y:
   ));
   const thumb = (x: number, y: number, mirror: boolean, down: number) => (
     <g transform={`translate(${x},${y}) scale(${mirror ? -1 : 1},1) rotate(-30) scale(${1 - down * 0.04})`}>
-      <rect x={-21} y={-8} width={42} height={230} rx={21} fill={skin} stroke={INK} strokeWidth={4} />
-      <rect x={-12} y={2} width={24} height={28} rx={11} fill="rgba(255,238,224,0.55)" stroke={INK} strokeWidth={2.5} />
+      <path d="M -23 22 Q -23 -8 0 -8 Q 23 -8 23 22 L 33 150 Q 36 196 0 196 Q -36 196 -33 150 Z" fill={skin} stroke={INK} strokeWidth={4.5} strokeLinejoin="round" />
+      <path d="M -12 4 Q -12 -3 0 -3 Q 12 -3 12 4 L 11 30 Q 0 34 -11 30 Z" fill="rgba(255,236,222,0.7)" stroke={INK} strokeWidth={2.5} />
       <path d="M -21 120 Q 0 132 21 120" stroke={INK} strokeWidth={2} fill="none" opacity={0.5} />
     </g>
   );

@@ -573,25 +573,25 @@ export const ENVS = {
   /* Nico episode sets — src/nico/sets.tsx (Italian liceo, teen bedroom, bathrooms, Matteo's flat) */
   aula: {
     C: Aula, bg: '#3d4259', fog: ['#454a66', 16, 44],
-    grade: {tint: [1.0, 0.98, 1.02] as [number, number, number], vignette: 0.62, exposure: 0.6, contrast: 1.1, saturation: 0.9, bloom: 0.45},
+    grade: {tint: [1.0, 0.98, 1.02] as [number, number, number], vignette: 0.62, exposure: 0.6, contrast: 1.1, saturation: 1.3, bloom: 0.45},
     light: {rim: 0.5, shade: '#16183a', shadeAmt: 0.26, lightDir: 1},
     tint: '#f2f2fb',
   },
   corridoio: {
     C: Corridoio, bg: '#3a3f58', fog: ['#444a64', 10, 32],
-    grade: {tint: [1.0, 0.98, 1.03] as [number, number, number], vignette: 0.64, exposure: 0.6, contrast: 1.1, saturation: 0.9, bloom: 0.45},
+    grade: {tint: [1.0, 0.98, 1.03] as [number, number, number], vignette: 0.64, exposure: 0.6, contrast: 1.1, saturation: 1.3, bloom: 0.45},
     light: {rim: 0.5, shade: '#16183a', shadeAmt: 0.26, lightDir: -1},
     tint: '#f2f2fb',
   },
   ingresso: {
     C: Ingresso, bg: '#9db8d8', fog: ['#b6c8dc', 18, 60],
-    grade: {tint: [1.0, 0.98, 1.01] as [number, number, number], vignette: 0.6, exposure: 0.52, contrast: 1.1, saturation: 0.88, bloom: 0.4},
+    grade: {tint: [1.0, 0.98, 1.01] as [number, number, number], vignette: 0.6, exposure: 0.52, contrast: 1.1, saturation: 1.2, bloom: 0.4},
     light: {rim: 0.45, shade: '#1c2046', shadeAmt: 0.24, lightDir: -1},
     tint: '#f6f2ff',
   },
   cameraNico: {
     C: CameraNico, bg: '#14162c', fog: ['#1b1d38', 6, 18],
-    grade: {tint: [0.95, 0.96, 1.05] as [number, number, number], vignette: 0.74, exposure: 1.05, contrast: 1.12, saturation: 0.82, bloom: 0.66},
+    grade: {tint: [0.95, 0.96, 1.05] as [number, number, number], vignette: 0.72, exposure: 1.3, contrast: 1.1, saturation: 0.8, bloom: 0.66},
     light: {rim: 0.5, shade: '#0c1038', shadeAmt: 0.34, lightDir: 0.4},
     tint: '#dfe3ff',
   },
@@ -609,7 +609,7 @@ export const ENVS = {
   },
   casaMatteo: {
     C: CasaMatteo, bg: '#241d3a', fog: ['#2b2345', 12, 40],
-    grade: {tint: [1.02, 0.96, 1.05] as [number, number, number], vignette: 0.72, exposure: 0.92, contrast: 1.12, saturation: 0.95, bloom: 0.7},
+    grade: {tint: [1.02, 0.96, 1.05] as [number, number, number], vignette: 0.72, exposure: 1.3, contrast: 1.1, saturation: 0.62, bloom: 0.7},
     light: {rim: 0.6, shade: '#1a1238', shadeAmt: 0.3, lightDir: -0.5},
     tint: '#fff0e8',
   },

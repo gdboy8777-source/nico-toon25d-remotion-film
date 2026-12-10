@@ -134,8 +134,8 @@ const italyMap = () => tex('nico-italymap', 128, 192, (c, w, h) => {
   c.fillStyle = '#8fb08a'; c.beginPath(); c.arc(30, 168, 10, 0, 7); c.fill();
 });
 export const Aula: React.FC = () => {
-  const wall = dado('aula-wall', '#d8d5c8', '#7d8f86');
-  const floor = terrazzo('aula-floor', '#9a9588', [5, 5]);
+  const wall = dado('aula-wall', '#e8dbb4', '#4f8d80');
+  const floor = terrazzo('aula-floor', '#b09a78', [5, 5]);
   const win = winTex('aula-win', 2, 2);
   const board = boardTex();
   const clock = clockTex('aula-clock', 40, 8);
@@ -143,8 +143,8 @@ export const Aula: React.FC = () => {
   const cols = [-2.9, -0.3, 2.9];
   return (
     <group>
-      <hemisphereLight args={['#c6d4ee', '#59607a', 1.5]} />
-      <directionalLight position={[7, 5, 1.5]} intensity={1.15} color="#eaf1ff" />
+      <hemisphereLight args={['#efe8f6', '#6d6478', 1.5]} />
+      <directionalLight position={[7, 5, 1.5]} intensity={1.15} color="#fff1dc" />
       <pointLight position={[0, 2.9, -1.6]} color="#f1f4ff" intensity={12} distance={9} decay={2} />
       <pointLight position={[0, 2.9, 2.8]} color="#f1f4ff" intensity={10} distance={9} decay={2} />
       <Pl p={[0, 0, 0]} s={[9.6, 10.4]} rot={FLOOR} map={floor} />
@@ -208,8 +208,8 @@ const bacheca = () => tex('nico-bacheca', 128, 96, (c, w, h) => {
 const exitSign = () => tex('nico-exit', 128, 48, (c, w, h) => { c.fillStyle = '#1f8a4c'; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.font = 'bold 15px "Trebuchet MS", sans-serif'; c.textAlign = 'center'; c.fillText('USCITA DI SICUREZZA', w / 2 + 10, 29); c.beginPath(); c.moveTo(14, 12); c.lineTo(32, 24); c.lineTo(14, 36); c.fill(); });
 export const Corridoio: React.FC = () => {
   const {t} = useStage();
-  const wall = dado('cor-wall', '#d3d0c2', '#6f8579', 0.42);
-  const floor = terrazzo('cor-floor', '#a29d90', [2, 14]);
+  const wall = dado('cor-wall', '#e6d6a6', '#4a8678', 0.42);
+  const floor = terrazzo('cor-floor', '#b3a07c', [2, 14]);
   const win = winTex('cor-win', 2, 2);
   const door = woodDoor();
   const glass = wiredGlass();
@@ -217,8 +217,8 @@ export const Corridoio: React.FC = () => {
   const zs = [4, 0.6, -2.8, -6.2, -11];
   return (
     <group>
-      <hemisphereLight args={['#c6d2ea', '#5a6078', 1.6]} />
-      <directionalLight position={[-6, 4, 1]} intensity={0.85} color="#e9f0ff" />
+      <hemisphereLight args={['#eee8f4', '#6a6278', 1.6]} />
+      <directionalLight position={[-6, 4, 1]} intensity={0.85} color="#fff0d8" />
       {[2, -2, -6, -10].map((z) => <pointLight key={z} position={[0, 2.8, z]} color="#f0f4ff" intensity={8 * flicker} distance={7} decay={2} />)}
       <Pl p={[0, 0, -4]} s={[4.4, 20]} rot={FLOOR} map={floor} />
       <Pl p={[0, 3.2, -4]} s={[4.4, 20]} rot={CEIL} c="#d8dae2" />
@@ -434,7 +434,7 @@ const BagnoC: React.FC<{warm: boolean}> = ({warm}) => {
       <Cy p={[0, 0.9, -2.1]} r={[0.2, 0.15]} h={0.05} c="#e4e6ec" seg={18} />
       <Cy p={[0, 1.02, -2.28]} r={[0.017, 0.017]} h={0.26} c="#c4c8d2" seg={6} />
       <Bx p={[0, 1.14, -2.2]} s={[0.04, 0.04, 0.2]} c="#c4c8d2" />
-      <Pl p={[0, 1.62, -2.385]} s={[1.3, 1.25]} rot={WN} map={mir} unlit mul={warm ? 0.78 : 0.9} />
+      <Pl p={[0, 1.62, -2.368]} s={[1.3, 1.25]} rot={WN} map={mir} unlit mul={warm ? 0.85 : 1.0} />
       <Bx p={[0, 1.62, -2.395]} s={[1.38, 1.33, 0.02]} c="#2b2d33" />
       <Bx p={[0, 2.38, -2.3]} s={[0.9, 0.05, 0.1]} c="#f4f6ff" unlit mul={1.9} />
       <Bx p={[-0.95, 1.3, -2.3]} s={[0.35, 0.8, 0.15]} c={warm ? '#7a6048' : '#e8eaf0'} />
@@ -532,8 +532,8 @@ export const CasaMatteo: React.FC = () => {
       <Bx p={[-3.4, 1.05, 5.76]} s={[1.0, 2.1, 0.06]} c="#3a2a22" />
       <Pl p={[-3.4, 1.05, 5.72]} s={[0.9, 2.0]} rot={WS} c="#ffd0a0" unlit mul={0.55} />
       <GlowPlane pos={[-3.4, 0.02, 5.0]} size={[2.0, 1.4]} color="#ffc890" opacity={0.25} />
-      <Cy p={[-5.0, 0.9, 4.6]} r={[0.02, 0.02]} h={1.8} c="#2b2833" seg={5} />
-      {[0, 1, 2].map((i) => <Bx key={i} p={[-5.0 + (i - 1) * 0.13, 1.5 - i * 0.1, 4.6]} s={[0.22, 0.6, 0.12]} c={['#3f4f6a', '#8a4a4a', '#4a6a52'][i]} />)}
+      <Cy p={[-4.5, 0.9, 5.4]} r={[0.02, 0.02]} h={1.8} c="#2b2833" seg={5} />
+      {[0, 1, 2].map((i) => <Bx key={i} p={[-4.5 + (i - 1) * 0.13, 1.5 - i * 0.1, 5.4]} s={[0.22, 0.6, 0.12]} c={['#3f4f6a', '#8a4a4a', '#4a6a52'][i]} />)}
       <Bx p={[2.8, 1.0, 5.76]} s={[0.9, 2.0, 0.06]} c="#6a5a52" />
       <Bx p={[2.8, 0.02, 5.7]} s={[0.8, 0.02, 0.05]} c="#ffe2b4" unlit mul={1.3} />
       <Dust box={[-5, 5, 0.6, 2.8, -5, 5]} count={46} size={0.02} vel={[0.004, 0.004, 0.002]} seed={13} color="#ffe2c0" opacity={0.45} />

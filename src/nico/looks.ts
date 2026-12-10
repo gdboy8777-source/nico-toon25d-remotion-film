@@ -5,14 +5,14 @@
  * Identity lock (storyboard §1): nicoDopo shares skin, wardrobe base (muted blue hoodie + backpack), pants and hair COLOUR with
  * nico; only the hair silhouette is refined (curl -> swoop) — a visual refinement, not a recast.
  */
-import {LOOKS} from '../style/characterCanvas';
+import {LOOKS, CHAR_OPTS} from '../style/characterCanvas';
 import type {Look} from '../style/characterCanvas';
 
 const SKIN = '#e0b08c';
 
 export const NICO_LOOKS: Record<string, Look> = {
   // protagonist, before / after
-  nico: {skin: SKIN, hair: 'curl', hairColor: '#2e211c', top: 'hoodie', topColor: '#4a5d73', pants: '#2b2d3d', backpack: true},
+  nico: {skin: SKIN, hair: 'bob', hairColor: '#2e211c', top: 'hoodie', topColor: '#4a5d73', pants: '#2b2d3d', backpack: true},
   nicoDopo: {skin: SKIN, hair: 'swoop', hairColor: '#2e211c', top: 'hoodie', topColor: '#4a5d73', pants: '#2b2d3d', backpack: true},
   // Sofia: polished, plum jacket, long chestnut hair
   sofia: {skin: '#e8bf9c', hair: 'long', hairColor: '#4a2a22', top: 'jacket', topColor: '#8a3f5c', inner: '#efe6d2', pants: '#2d3b55', female: true, blush: true},
@@ -21,7 +21,7 @@ export const NICO_LOOKS: Record<string, Look> = {
   // Lorenzo: controlled, black bomber, swept hair, light shirt
   lorenzo: {skin: '#e3b894', hair: 'swoop', hairColor: '#14111a', top: 'jacket', topColor: '#1d1d28', inner: '#d8d4e0', pants: '#1f2330'},
   // first-year student: smaller, glasses, sage sweater, backpack — clearly NOT a second Nico
-  primoAnno: {skin: '#dcae88', hair: 'bob', hairColor: '#5a3b26', top: 'sweater', topColor: '#6f8a6a', pants: '#3a3f55', glasses: true, backpack: true, size: 0.9},
+  primoAnno: {skin: '#dcae88', hair: 'swoop', hairColor: '#7a5636', top: 'sweater', topColor: '#6f8a6a', pants: '#3a3f55', glasses: true, backpack: true, size: 0.9},
   // Sofia's friends / schoolgirls
   amica1: {skin: '#e6bd99', hair: 'bun', hairColor: '#6a3a2a', top: 'cardigan', topColor: '#c27a5a', inner: '#efe6d2', pants: '#2d3b55', female: true, blush: true},
   amica2: {skin: '#d8a984', hair: 'bob', hairColor: '#1f1a2e', top: 'sweater', topColor: '#5a6ab8', pants: '#3a4a6a', female: true, blush: true},
@@ -48,6 +48,7 @@ let done = false;
 export function registerNicoLooks() {
   if (done) return;
   Object.assign(LOOKS, NICO_LOOKS, TEEN_EXTRAS);
+  CHAR_OPTS.grounded = true;
   done = true;
 }
 registerNicoLooks();
