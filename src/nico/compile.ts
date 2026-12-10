@@ -48,6 +48,7 @@ export interface NBeat {
   card?: any;
   ex?: Array<{look: string; at: string | Pt; face?: Face; sit?: boolean; back?: boolean; prop?: Prop}>;
   hand?: 'one' | 'two' | 'none';
+  wi?: number; skin?: string;
   tr?: 'fade' | 'whip';
 }
 export interface Compiled {
@@ -141,8 +142,8 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
 
   const p0Ref = b.at?.[0] ?? who0;
   const p1Ref = b.at?.[1] ?? who1;
-  const P0 = spotOf(b.env, p0Ref, m.spots.a ?? [0, 0]);
-  const P1: Pt | undefined = who1 ? spotOf(b.env, b.at?.[1], m.spots[who1] ?? [P0[0] + 1.0, P0[1]]) : undefined;
+  const P0: Pt = b.at?.[0] !== undefined ? spotOf(b.env, b.at[0]) : (m.spots[who0] ?? m.spots.nico ?? (Object.values(m.spots)[0] as Pt));
+  const P1: Pt | undefined = who1 ? (b.at?.[1] !== undefined ? spotOf(b.env, b.at[1]) : (m.spots[who1] ?? [P0[0] + 1.0, P0[1]])) : undefined;
   const sit0 = b.sit?.[0] ?? isSeatedSpot(b.env, p0Ref);
   const sit1 = b.sit?.[1] ?? isSeatedSpot(b.env, p1Ref);
   const az0 = b.az ?? DEFAULT_AZ[b.env] ?? 0;
@@ -170,7 +171,7 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
   const placeBehind = (target: Pt, dir: Pt, d: number): Pt => [target[0] - dir[0] * d, target[1] - dir[1] * d];
 
   if (b.fr === 'wide') {
-    const w = m.wide[Math.floor(hashN(seed) * m.wide.length)];
+    const w = m.wide[(b.wi ?? Math.floor(hashN(seed) * m.wide.length)) % m.wide.length];
     a = {...w, pos: [...w.pos] as [number, number, number], look: [...w.look] as [number, number, number]};
     if (b.az !== undefined) { const c = placeBehind(P0, fwdOf(b.az), 5.0); const cc = clampB(c, m); a = {pos: [cc[0], 2.0, cc[1]], look: [P0[0], 1.25, P0[1]], fov: 42}; }
     dof = 11; hand = 0.55;
@@ -275,7 +276,7 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
 
   const light = {lightDir: clamp(dot(keyV, r) * 1.4, -1, 1)};
   const tone = b.tone ? TONES[b.tone] : undefined;
-  const phoneArms = b.prop === 'phone' ? {arms: 'propUp' as Arms, prop: 'phone' as Prop} : {};
+  const phoneArms: {arms?: Arms; prop?: Prop} = b.prop === 'phone' ? {arms: 'propUp' as Arms, prop: 'phone' as Prop} : {};
 
   const actors: ActorSpec[] = [];
   const principal = (look: string, P: Pt, A: typeof A0, role: 0 | 1, sit: boolean, extra: Partial<ActorSpec>): ActorSpec => ({
@@ -293,11 +294,10 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
   } else {
     const wk = walkEnds ? {at: walkEnds[0], walk: {to: walkEnds[1], t0: 0, t1: dur}} : {};
     actors.push(principal(who0, P0, A0, 0, sit0 && !walkEnds, {focus: true, facing: K([[0, facing0]]), ...phoneArms, arms: phoneArms.arms ?? ap, ...wk}));
-    if (who1 && P1) {
+    if (who1 && P1 && (b.fr === 'ots' || b.fr === 'two' || b.fr === 'wide')) {
       const back = b.fr === 'ots';
       actors.push(principal(who1, P1, A1 as typeof A0, 1, sit1, {
         facing: K([[0, -0.5 * side]]), back, ...(back ? {tint: '#8f88aa', lookX: undefined, face: undefined} : {}),
-        ...(b.fr === 'close' || b.fr === 'walk' ? {opacity: 0} : {}),
       }));
     }
   }
@@ -324,7 +324,7 @@ export function compileBeat(b: NBeat, ctx: Ctx): Compiled {
   }
   (b.ex ?? []).forEach((x, k) => {
     const P = spotOf(b.env, x.at);
-    actors.push({look: x.look, at: P, legs: true, sit: x.sit, back: x.back, res: 0.5, seed: seed + 70 + k, face: K([[0, x.face ?? 'attentive']]), lookX: K([[0, 0.15]]), prop: x.prop ? K([[0, x.prop]]) : undefined, ...(x.prop ? {arms: K([[0, 'propUp' as Arms]])} : {}), blinks: [0.8 + k * 0.7, 3.5 + k]});
+    actors.push({look: x.look, at: P, legs: true, sit: x.sit, back: x.back, res: 0.5, seed: seed + 70 + k, face: K([[0, x.face ?? 'attentive']]), lookX: K([[0, 0.15]]), prop: x.prop, ...(x.prop ? {arms: K([[0, 'propUp' as Arms]])} : {}), blinks: [0.8 + k * 0.7, 3.5 + k]});
   });
 
   const shot: ShotSpec = {

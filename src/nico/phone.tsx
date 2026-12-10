@@ -176,8 +176,8 @@ const Screen: React.FC<{spec: Spec; inner?: ShotSpec; t: number; dur: number}> =
             <Txt size={19} weight={800}>{spec.name}</Txt>
           </div>
           <div style={{display: 'flex', flexDirection: 'column', gap: 12, marginTop: 22}}>
-            {msgs.map(([side, text, at], i) => (
-              <div key={i} style={{alignSelf: side === 'out' ? 'flex-end' : 'flex-start', maxWidth: '82%', padding: '12px 15px', borderRadius: 20, background: side === 'out' ? `linear-gradient(180deg,${VI2},${VI})` : 'rgba(255,255,255,0.13)', color: side === 'out' ? '#120a2e' : '#fff', fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 18, lineHeight: 1.2, opacity: a(at), transform: `translateY(${(1 - a(at)) * 16}px)`}}>{text}</div>
+            {msgs.map(([side, text, at], i) => side === 'seen' ? (<div key={i} style={{alignSelf: 'flex-end', fontFamily: FONT_DISPLAY, fontWeight: 600, fontSize: 13, color: '#9a93c0', opacity: a(at <= 0 ? -1 : at)}}>{text}</div>) : (
+              <div key={i} style={{alignSelf: side === 'out' ? 'flex-end' : 'flex-start', maxWidth: '82%', padding: '12px 15px', borderRadius: 20, background: side === 'out' ? `linear-gradient(180deg,${VI2},${VI})` : 'rgba(255,255,255,0.13)', color: side === 'out' ? '#120a2e' : '#fff', fontFamily: FONT_DISPLAY, fontWeight: 700, fontSize: 18, lineHeight: 1.2, opacity: a(at <= 0 ? -1 : at), transform: `translateY(${(1 - a(at <= 0 ? -1 : at)) * 16}px)`}}>{text}</div>
             ))}
           </div>
         </div>);
@@ -187,7 +187,7 @@ const Screen: React.FC<{spec: Spec; inner?: ShotSpec; t: number; dur: number}> =
         <>
           <div style={{position: 'absolute', inset: 0}}>{inner ? <Nested shot={inner} /> : null}</div>
           <div style={{position: 'absolute', left: 18, right: 18, bottom: 150, textAlign: 'center', opacity: a(0.6), transform: `translateY(${(1 - a(0.6)) * 20}px)`}}>
-            <span style={{display: 'inline-block', padding: '10px 14px', borderRadius: 12, background: 'rgba(0,0,0,0.55)', fontFamily: FONT_DISPLAY, fontWeight: 900, fontSize: 22, lineHeight: 1.2}}>{spec.text}</span>
+            <span style={{display: spec.text ? 'inline-block' : 'none', padding: '10px 14px', borderRadius: 12, background: 'rgba(0,0,0,0.55)', fontFamily: FONT_DISPLAY, fontWeight: 900, fontSize: 22, lineHeight: 1.2}}>{spec.text}</span>
           </div>
           <div style={{position: 'absolute', left: 16, top: 44, display: 'flex', alignItems: 'center', gap: 8}}><div style={{width: 32, height: 32, borderRadius: 16, background: '#8a3f5c', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: FONT_DISPLAY, fontWeight: 900, fontSize: 14}}>S</div><Txt size={14} weight={800}>sofia · ora</Txt></div>
           {spec.react ? <div style={{position: 'absolute', right: 14, bottom: 60, padding: '8px 12px', borderRadius: 14, background: 'rgba(0,0,0,0.5)'}}><Txt size={16} weight={800}>{Math.round(spec.react * ease(clamp((t - 0.8) / 2.5)))} reazioni</Txt></div> : null}
@@ -209,7 +209,7 @@ const Screen: React.FC<{spec: Spec; inner?: ShotSpec; t: number; dur: number}> =
         <div style={{position: 'absolute', inset: 0, padding: '64px 16px 0'}}>
           <Txt size={20} weight={900} style={{marginBottom: 14}}>Commenti</Txt>
           {cs.map(([n, c], i) => (
-            <div key={i} style={{display: 'flex', gap: 11, marginBottom: 16, opacity: a(0.2 + i * (spec.gap ?? 0.8)), transform: `translateY(${(1 - a(0.2 + i * (spec.gap ?? 0.8))) * 18}px)`}}>
+            <div key={i} style={{display: 'flex', gap: 11, marginBottom: 16, opacity: a(i < (spec.pre ?? 0) ? -1 : 0.2 + (i - (spec.pre ?? 0)) * (spec.gap ?? 0.8)), transform: `translateY(${(1 - a(i < (spec.pre ?? 0) ? -1 : 0.2 + (i - (spec.pre ?? 0)) * (spec.gap ?? 0.8))) * 18}px)`}}>
               <div style={{width: 36, height: 36, borderRadius: 18, background: ['#a85a8a', '#4a8aa8', '#c8905a', '#6a8a52'][i % 4], flexShrink: 0}} />
               <div style={{padding: '10px 14px', borderRadius: 16, background: 'rgba(255,255,255,0.1)'}}><Txt size={13} weight={800} color={VI2}>{n}</Txt><Txt size={18} weight={700}>{c}</Txt></div>
             </div>
@@ -223,6 +223,7 @@ const Screen: React.FC<{spec: Spec; inner?: ShotSpec; t: number; dur: number}> =
 
 /** thumb tip target on the BODY (390x800) as a function of time + ui */
 function thumbAt(spec: Spec, t: number): {x: number; y: number; down: number} {
+  if (spec.away) return {x: 318, y: 742, down: 0};
   const idle = {x: 262 + Math.sin(t * 1.3) * 5, y: 650 + Math.cos(t * 1.7) * 5, down: 0};
   switch (spec.ui) {
     case 'ask': {

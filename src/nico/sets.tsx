@@ -457,8 +457,8 @@ export const BagnoNico: React.FC = () => <BagnoC warm={false} />;
 export const BagnoMatteo: React.FC = () => <BagnoC warm />;
 
 /* ============================================================== CASA DI MATTEO (party flat) ============================================================== */
-export const PartyClock: React.FC<{minute: number}> = ({minute}) => {
-  const clock = clockTex(`party-clock-${minute}`, minute, 23, true);
+export const PartyClock: React.FC<{minute: number; hour?: number}> = ({minute, hour = 23}) => {
+  const clock = clockTex(`party-clock-${hour}-${minute}`, minute, hour, true);
   return <Pl p={[-2.4, 2.25, -6.12]} s={[0.5, 0.5]} rot={WN} map={clock} unlit mul={0.9} />;
 };
 export const CasaMatteo: React.FC = () => {
@@ -552,7 +552,7 @@ export const SETMETA: Record<string, SetMeta> = {
   },
   corridoio: {
     bounds: [-1.7, 1.7, -12.4, 5.2], key: [-1, 0.1],
-    spots: {nico: [0.3, 3.4], nicoA: [0.3, 3.0], nicoB: [0.1, -2.0], nicoC: [0.1, -7.0], sofia: [0.9, -9.3], amica1: [0.1, -9.5], amica2: [1.2, -8.6], ragazza1: [0.7, -0.4], ragazza2: [-0.2, -0.9], lorenzo: [-0.5, -3.0], leo: [-0.4, 3.0], vend: [1.0, -9.0], door: [1.6, -2.8]},
+    spots: {nico: [0.3, 3.4], nicoA: [0.3, 3.0], nicoB: [0.1, -2.0], nicoC: [0.1, -7.0], sofia: [0.9, -9.3], amica1: [0.1, -9.5], amica2: [1.2, -8.6], ragazza1: [1.1, -1.2], ragazza2: [1.3, -0.4], nicoFar: [-1.1, -10.8], lorenzo: [-0.5, -3.0], leo: [-0.4, 3.0], vend: [1.0, -9.0], door: [1.6, -2.8]},
     seats: [], groups: [[-1.0, -4.8], [1.1, -6.2], [-0.9, -11.0], [0.8, -1.6]],
     wide: [{pos: [0.2, 1.6, 4.9], look: [0, 1.4, -10], fov: 36}, {pos: [-0.4, 2.0, -11.8], look: [0.1, 1.2, 3], fov: 36}],
   },
@@ -581,7 +581,7 @@ export const SETMETA: Record<string, SetMeta> = {
     bounds: [-5.5, 5.5, -5.3, 5.3], key: [-0.5, -0.3],
     spots: {
       wall: [-5.1, 2.6], nico: [-0.6, 3.6], door: [-3.4, 4.9], entry: [-3.4, 4.2], sofa: [-4.4, -1.2], center: [-1.0, 1.2], kitchen: [3.4, -3.2],
-      sofia: [-0.2, 2.4], lorenzo: [3.4, -2.4], matteo: [-3.0, 3.0], amica1: [-4.0, -0.4], amica2: [-4.1, -2.2], baño: [2.8, 4.9], balcony: [4.8, 1.6], tableA: [-2.6, 0.9], tableB: [-1.5, 1.4],
+      sofia: [-0.2, 2.4], lorenzo: [3.4, -2.4], matteo: [-3.0, 3.0], amica1: [-4.0, -0.4], amica2: [-4.1, -2.2], bagno: [2.8, 4.9], balcony: [4.8, 1.6], tableA: [-2.6, 0.9], tableB: [-1.5, 1.4],
     },
     seats: [], groups: [[-2.6, -2.8], [1.4, -1.4], [4.3, 0.9], [-0.4, 2.2], [3.6, -3.8]],
     wide: [{pos: [-4.3, 1.9, 4.8], look: [0.6, 1.2, -2.2], fov: 46}, {pos: [3.9, 2.0, 4.6], look: [-1.0, 1.2, -2.6], fov: 46}, {pos: [-0.6, 2.2, 5.0], look: [0, 1.3, -4], fov: 44}],
