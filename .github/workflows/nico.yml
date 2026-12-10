@@ -12,7 +12,9 @@ on:
   push:
     branches: [main]
     paths: ['src/**', 'storyboard/**', 'scripts/**', 'episodes/nico.json', 'timing/**', '.github/workflows/nico.yml']
-concurrency: {group: nico-${{ github.ref }}-${{ github.event.inputs.mode || 'push' }}, cancel-in-progress: false}
+concurrency:
+  group: nico-${{ github.ref }}-${{ github.event.inputs.mode || 'push' }}
+  cancel-in-progress: false
 env:
   APT_LIBS: libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libasound2t64 libpango-1.0-0 libcairo2 ffmpeg imagemagick fonts-dejavu-core
   NARRATION_DRIVE_ID: ${{ secrets.NARRATION_DRIVE_ID }}
